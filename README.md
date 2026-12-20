@@ -23,6 +23,7 @@ Possible future products (not yet approved or started):
 | Area | Tool |
 | --- | --- |
 | Primary language | TypeScript |
+| Package manager and workspaces | npm and npm workspaces |
 | Source control and documentation | GitHub (source of truth) |
 | Hosting and deployment | Cloudflare (Git-connected): Pages, Workers, D1 |
 | Shared media | Cloudinary |
@@ -31,14 +32,14 @@ Possible future products (not yet approved or started):
 | Architecture, specs, review | ChatGPT |
 | Implementation in small batches | Claude |
 
-Nothing in this stack has been installed or configured in the repository yet.
+Installed so far: TypeScript, via npm workspaces (Batch 01.3, pending testing). Cloudflare, Cloudinary and all other services are not yet configured.
 
 ## Current development status
 
 - Current phase: Phase 01 (in progress)
 - Batch 01.1 (documentation): implemented and committed; see `PHASE_STATUS.md` for its approval status.
 - Batch 01.2 (monorepo skeleton): implemented, verified and approved by owner.
-- Batch 01.3 (TypeScript foundation): not started; awaiting approval.
+- Batch 01.3 (TypeScript foundation): implementation delivered, pending testing and owner approval.
 - No application code, database, or deployment exists yet.
 
 ## Repository structure
@@ -55,6 +56,16 @@ This structure was established in Batch 01.2 and contains placeholders only.
 | `scripts/` | Future automation and maintenance scripts |
 
 Each directory has its own `README.md` explaining its responsibility.
+
+## Working with the workspaces
+
+The repository uses npm workspaces (`apps/*` and `packages/*`). Run these from the repository root:
+
+- `npm install` installs dependencies.
+- `npm run typecheck` type-checks every workspace.
+- `npm run workspaces:list` lists the six workspaces.
+
+Workspaces: `@jenga/platform-web`, `@jenga/platform-api`, `@jenga/contracts`, `@jenga/platform-core`, `@jenga/ui`, `@jenga/module-kit`. They contain only placeholder source files.
 
 ## Repository documentation guide
 

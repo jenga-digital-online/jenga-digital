@@ -31,3 +31,16 @@ GitHub is the source of truth for code and project documentation.
 ## D-006: Work in phases and batches
 
 Development proceeds in phases made of small batches. Work does not continue to the next batch until the owner approves.
+
+## D-007: Package manager and workspace strategy
+
+npm is the package manager. npm workspaces is the monorepo strategy. The active workspaces are `apps/*` and `packages/*`. `modules/*` is not an active workspace yet. `package-lock.json` is committed for reproducible installs.
+
+## D-008: TypeScript foundation conventions
+
+- Packages use the `@jenga/` namespace and are private.
+- TypeScript is a shared root development dependency.
+- Shared compiler settings live in `tsconfig.base.json` (strict mode, `noEmit`, ES2022 target, `Bundler` module resolution). Each workspace extends it.
+- Each workspace exposes a `typecheck` script.
+- No Node.js engine requirement is imposed until tested in the owner's Termux environment.
+- Cloudflare Worker types, framework types, linting, formatting, testing frameworks and bundlers are deferred to later batches.

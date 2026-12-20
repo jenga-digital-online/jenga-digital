@@ -1,6 +1,6 @@
 # Phase Status
 
-Last updated: after owner approval of Batch 01.2.
+Last updated: Batch 01.3 delivered, pending testing.
 
 Status values: Not started, In progress, Pending verification, Implemented, Tested, Approved.
 See `docs/PHASE_MANAGEMENT.md` for definitions.
@@ -30,7 +30,7 @@ The titles below are working placeholders only. Phase scopes will be defined by 
 | --- | --- | --- | --- | --- |
 | 01.1 | Repository Governance and Project Documentation | Implemented and committed (owner to confirm approval status) | Not recorded | Files are in the repository. Update this row when the owner confirms approval. |
 | 01.2 | Monorepo Skeleton | Completed and approved | Yes | Owner reviewed the repository structure. Verified commit adeb62669709b298d55f8b1d50363a05e6d019b0, "Batch 01.2: monorepo skeleton". |
-| 01.3 | TypeScript Foundation | Not started (proposal pending owner approval) | No | No implementation until the package manager, workspace configuration, and scope are approved. |
+| 01.3 | TypeScript Foundation | Implementation delivered, not yet tested | No | Awaiting `npm install` and `npm run typecheck` in Termux. Mark tested only after they pass. Owner approval is separate. |
 
 ## Batch completion record
 
