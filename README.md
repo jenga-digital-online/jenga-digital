@@ -32,14 +32,16 @@ Possible future products (not yet approved or started):
 | Architecture, specs, review | ChatGPT |
 | Implementation in small batches | Claude |
 
-Installed so far: TypeScript, via npm workspaces (Batch 01.3, pending testing). Cloudflare, Cloudinary and all other services are not yet configured.
+Installed so far: TypeScript, via npm workspaces. Cloudflare, Cloudinary and all other services are not yet configured.
+
+Tested with Node.js v26.15.1 and npm 12.2.3 in Termux.
 
 ## Current development status
 
 - Current phase: Phase 01 (in progress)
 - Batch 01.1 (documentation): implemented and committed; see `PHASE_STATUS.md` for its approval status.
 - Batch 01.2 (monorepo skeleton): implemented, verified and approved by owner.
-- Batch 01.3 (TypeScript foundation): implementation delivered, pending testing and owner approval.
+- Batch 01.3 (TypeScript foundation): implemented and tested; awaiting owner approval.
 - No application code, database, or deployment exists yet.
 
 ## Repository structure
