@@ -1,6 +1,6 @@
 # Phase Status
 
-Last updated: Batch 01.1 (documentation).
+Last updated: Batch 01.2 (monorepo skeleton).
 
 Status values: Not started, In progress, Pending verification, Implemented, Tested, Approved.
 See `docs/PHASE_MANAGEMENT.md` for definitions.
@@ -28,7 +28,9 @@ The titles below are working placeholders only. Phase scopes will be defined by 
 
 | Batch | Title | Status | Verified by owner | Notes |
 | --- | --- | --- | --- | --- |
-| 01.1 | Repository Governance and Project Documentation | Pending implementation until verified | No | Documentation files delivered; awaiting owner verification and approval |
+| 01.1 | Repository Governance and Project Documentation | Pending implementation until verified (owner to update when verified) | No | Update this row once the owner has verified the files in the repository |
+| 01.2 | Monorepo Skeleton | Implemented, pending owner verification | No | Directories and README files provided for manual transfer; not yet checked in the repository |
+| 01.3 | To be defined | Not started | No | Do not start without owner approval |
 
 ## Batch completion record
 

@@ -2,60 +2,60 @@
 
 ## Project identity
 
-Jenga Digital: a long-term modular digital business platform. Owner works from an Android phone (SPCK, GitHub, Termux).
+Jenga Digital: a long-term modular digital business platform with shared infrastructure and future independent products. Owner works from an Android phone (SPCK, GitHub, Termux). Primary language: TypeScript. Cloudflare (Pages, Workers, D1) and Cloudinary are the approved services.
 
 ## Current phase and batch
 
-Phase 01, Batch 01.1: Repository Governance and Project Documentation. Status: pending implementation until verified by the owner.
+Phase 01, Batch 01.2: Monorepo Skeleton. Status: implemented, pending owner verification. Batch 01.1 keeps whatever approval status is recorded in `PHASE_STATUS.md`.
 
 ## Objective of the batch
 
-Establish the permanent documentation and governance foundation. No application code.
+Establish a clean directory structure separating platform apps, shared packages, future products, infrastructure configuration, and documentation. Structure only.
+
+## Directories created
+
+apps/, apps/platform-web/, apps/platform-api/, packages/, packages/contracts/, packages/platform-core/, packages/ui/, packages/module-kit/, modules/, infrastructure/, infrastructure/cloudflare/, infrastructure/cloudinary/, docs/architecture/, docs/development/, docs/batches/, scripts/
 
 ## Files created or modified
 
-Created (provided as full contents for manual copying into SPCK):
+Created: a README.md in each directory listed above (16 files).
 
-- README.md
-- MASTER_ARCHITECTURE.md
-- PHASE_STATUS.md
-- DECISIONS.md
-- HANDOFF.md
-- docs/DEVELOPMENT_WORKFLOW.md
-- docs/PHASE_MANAGEMENT.md
+Modified: README.md (added repository structure section and status update), PHASE_STATUS.md (Batch 01.2 row, Batch 01.3 row), HANDOFF.md.
 
-Modified: none. The repository was not accessible to the implementing agent, so existing files were not inspected.
+Unchanged: MASTER_ARCHITECTURE.md, DECISIONS.md, docs/DEVELOPMENT_WORKFLOW.md, docs/PHASE_MANAGEMENT.md.
 
 ## Work completed
 
-All seven required documentation files were written.
+All files for the directory structure and its documentation were written and provided for manual transfer.
 
 ## Work not completed
 
-- Batch 01.2 and later: not started.
-- No application code, dependencies, database, API endpoints, or Cloudflare deployment exist.
-- Phase 02 to 12 scopes are undefined.
+- The implementing agent could not access the repository, so nothing was created or verified there directly.
+- Batch 01.3 and later: not started.
+- No application code, dependencies, package managers, TypeScript configuration, Cloudflare configuration, Cloudinary configuration, database, or API endpoints exist.
 
-## Tests performed and results
+## Tests or checks performed
 
-No code tests apply. A manual consistency check of the documents was performed by the authoring agent. Owner verification in the repository is still required.
+Documents were checked for consistency with each other. Repository state, Git state, and file presence were not checked because the repository was inaccessible. Owner verification is required.
 
 ## Known issues
 
-- Phase 02 to 12 titles are placeholders.
-- The repository state was not inspected, so conflicts with pre-existing files are unchecked.
+- `docs/DEVELOPMENT_WORKFLOW.md` and `docs/PHASE_MANAGEMENT.md` remain in `docs/` rather than `docs/development/`. They were not moved to avoid breaking references. Moving them needs owner approval.
+- The directory structure is not recorded in `DECISIONS.md`; recording it is the owner's decision.
+- Batch 01.1 verification status is unconfirmed.
+- Phase 02 to 12 titles are still placeholders.
 
 ## Decisions made
 
-Only those in `DECISIONS.md` (D-001 to D-006), taken from the owner's batch instructions. No new architectural decisions were introduced.
+No new architectural decisions. The structure follows the owner's Batch 01.2 specification.
 
-## Next steps for the next Claude account
+## Exact next steps for the next Claude account
 
-1. Inspect the repository first: list all files and read `README.md`, `HANDOFF.md`, `PHASE_STATUS.md`, `DECISIONS.md`, and `MASTER_ARCHITECTURE.md` before doing anything.
-2. Confirm that Batch 01.1 files exist and match what is described here.
-3. Do not start Batch 01.2 until the owner has verified and approved Batch 01.1 and provides the Batch 01.2 instructions.
-4. When a batch is finished, update `PHASE_STATUS.md` and this file, and deliver complete files with exact paths.
+1. Inspect the actual repository first: list the directories, read all root documents, and check Git state. Do not rely on this file alone.
+2. Confirm every directory and README listed above exists and that no Batch 01.1 file was lost.
+3. Wait for the owner to verify Batch 01.2 and to give Batch 01.3 instructions. Do not start Batch 01.3 without approval.
+4. When finished, update `PHASE_STATUS.md` and this file.
 
 ## Mandatory instruction
 
-**Inspect the repository before continuing. Do not rely on this file alone.**
+**Inspect the repository before continuing. The repository, not this file, is the source of truth.**

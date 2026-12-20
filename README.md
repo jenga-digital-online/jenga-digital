@@ -36,11 +36,24 @@ Nothing in this stack has been installed or configured in the repository yet.
 ## Current development status
 
 - Current phase: Phase 01 (in progress)
-- Current batch: Batch 01.1, Repository Governance and Project Documentation
-- Batch 01.1 status: pending implementation until verified by the owner
+- Batch 01.1 (documentation): see `PHASE_STATUS.md` for its verification status.
+- Batch 01.2 (monorepo skeleton): implemented, pending owner verification.
 - No application code, database, or deployment exists yet.
 
-See `PHASE_STATUS.md` for the live status of every phase and batch.
+## Repository structure
+
+This structure was established in Batch 01.2 and contains placeholders only.
+
+| Directory | Purpose |
+| --- | --- |
+| `apps/` | Platform applications: `platform-web` (future Pages app), `platform-api` (future Workers API) |
+| `packages/` | Shared platform packages: `contracts`, `platform-core`, `ui`, `module-kit` |
+| `modules/` | Future independent Jenga products, kept separate from the platform |
+| `infrastructure/` | Future Cloudflare and Cloudinary configuration |
+| `docs/` | Documentation: `architecture/`, `development/`, `batches/`, plus workflow documents |
+| `scripts/` | Future automation and maintenance scripts |
+
+Each directory has its own `README.md` explaining its responsibility.
 
 ## Repository documentation guide
 
@@ -54,4 +67,4 @@ See `PHASE_STATUS.md` for the live status of every phase and batch.
 | `docs/DEVELOPMENT_WORKFLOW.md` | Roles and the manual mobile workflow |
 | `docs/PHASE_MANAGEMENT.md` | Phase/batch system, acceptance criteria, handoff rules |
 
-New contributors and new Claude accounts should read `HANDOFF.md` first, then `PHASE_STATUS.md`.
+New contributors and new Claude accounts should read `HANDOFF.md` first, then `PHASE_STATUS.md`, and must inspect the actual repository before changing anything.
