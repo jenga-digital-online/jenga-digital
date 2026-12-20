@@ -36,8 +36,9 @@ Nothing in this stack has been installed or configured in the repository yet.
 ## Current development status
 
 - Current phase: Phase 01 (in progress)
-- Batch 01.1 (documentation): see `PHASE_STATUS.md` for its verification status.
-- Batch 01.2 (monorepo skeleton): implemented, pending owner verification.
+- Batch 01.1 (documentation): implemented and committed; see `PHASE_STATUS.md` for its approval status.
+- Batch 01.2 (monorepo skeleton): implemented, verified and approved by owner.
+- Batch 01.3 (TypeScript foundation): not started; awaiting approval.
 - No application code, database, or deployment exists yet.
 
 ## Repository structure

@@ -8,13 +8,14 @@ Repository: https://github.com/jenga-digital-online/jenga-digital
 
 ## Access status
 
-- GitHub access works. The owner can access the repository, and commits and pushes have completed successfully.
-- ChatGPT's GitHub connection is established and repository inspection works.
+- GitHub access is working for the owner; commits and pushes have completed successfully.
+- ChatGPT's GitHub integration is established and repository inspection works.
+- The latest repository inspection (by ChatGPT, as reported by the owner) independently confirmed the committed structure.
 - Do not assume GitHub access is unavailable, and do not prepare manual-transfer workarounds for that reason.
 
 ## Current phase and batch
 
-Phase 01. Batch 01.2 (Monorepo Skeleton) is completed, approved and closed. Batch 01.3 (TypeScript Foundation) is not started; a proposal awaits owner approval.
+Phase 01. Batch 01.2 (Monorepo Skeleton) is completed, approved and closed. Batch 01.3 (TypeScript Foundation) is not started and awaits owner approval of its proposal.
 
 ## Batch 01.2 outcome
 
@@ -22,7 +23,6 @@ Phase 01. Batch 01.2 (Monorepo Skeleton) is completed, approved and closed. Batc
 - Owner approval: the owner personally reviewed the repository structure and confirmed satisfaction.
 - Verified commit: adeb62669709b298d55f8b1d50363a05e6d019b0, "Batch 01.2: monorepo skeleton".
 - Directories: apps/ (platform-web, platform-api), packages/ (contracts, platform-core, ui, module-kit), modules/, infrastructure/ (cloudflare, cloudinary), docs/ (architecture, development, batches), scripts/. Each has a README.md.
-- Modified root files: README.md, PHASE_STATUS.md, HANDOFF.md. MASTER_ARCHITECTURE.md and DECISIONS.md were unchanged.
 
 ## Work not completed
 
@@ -35,7 +35,6 @@ Phase 01. Batch 01.2 (Monorepo Skeleton) is completed, approved and closed. Batc
 - The directory structure is not recorded in `DECISIONS.md`. Recording it is the owner's decision.
 - Batch 01.1 approval status is not explicitly recorded; confirm with the owner.
 - Phase 02 to 12 titles are still placeholders.
-- The agent that wrote this update could not open the repository itself (fetch was rate-limited), so this update reflects the owner's report. Verify against the repository.
 
 ## Decisions made
 
