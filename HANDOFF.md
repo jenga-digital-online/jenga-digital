@@ -14,62 +14,62 @@ Repository: https://github.com/jenga-digital-online/jenga-digital (branch `main`
 
 ## Current phase and batch
 
-Phase 01. Batch 01.2 (Monorepo Skeleton) is completed and approved (commit adeb62669709b298d55f8b1d50363a05e6d019b0). Batch 01.3 (TypeScript Foundation) is implemented and tested, and awaits owner approval.
+Phase 01. Batches 01.2 and 01.3 are completed and approved. Batch 01.4 (Foundation Hardening and Validation) is implemented and tested, and awaits owner approval.
 
-## Batch 01.3 summary
+## Batch 01.3 outcome
 
-- Objective: minimal TypeScript foundation using npm workspaces.
-- Package manager: npm. Workspace strategy: npm workspaces over `apps/*` and `packages/*`. `modules/*` is not a workspace yet.
-- Workspaces: @jenga/platform-web, @jenga/platform-api, @jenga/contracts, @jenga/platform-core, @jenga/ui, @jenga/module-kit (all private).
-- Files added: root `package.json`, `package-lock.json`, `tsconfig.base.json`, `tsconfig.json`, `.gitignore`; a `package.json`, `tsconfig.json` and placeholder `src/index.ts` in each of the six workspaces.
-- Files modified: DECISIONS.md (D-007, D-008), PHASE_STATUS.md, README.md, HANDOFF.md.
-- Commits: 2faec3c (Batch 01.3 foundation files, as pulled into Termux) and 7304917 ("Batch 01.3: add package-lock.json").
+- Owner approval recorded (stated in the owner's Batch 01.4 brief).
+- npm workspaces over `apps/*` and `packages/*`; six private `@jenga/*` workspaces; TypeScript shared from the root.
+- Tested in Termux with Node v26.15.1 and npm 12.2.3. Lockfile commit: 7304917. Results recorded in commit 6954eda.
 
-## Tested versions (Termux on Android)
+## Batch 01.4 summary
 
-- Node.js: v26.15.1
-- npm: 12.2.3
+- Objective: harden and validate the existing foundation without adding functionality.
+- Change: `apps/platform-web/tsconfig.json` now sets `lib` to ES2022, DOM and DOM.Iterable. `tsconfig.base.json` is unchanged.
+- Consistency review: no other inconsistencies were identified. The review covered the foundation files and the validation output.
+- Files modified: `apps/platform-web/tsconfig.json`, `PHASE_STATUS.md`, `HANDOFF.md`.
+- Files created: none.
+- Commits: 7022fb6 ("Batch 01.4: add DOM typings to platform-web"); documentation update committed separately after it.
 
-No Node.js engine requirement was added to `package.json`.
+## Tested versions
+
+Node.js v26.15.1 and npm 12.2.3 (Termux on Android). These were recorded in the Batch 01.3 test run on the same installation; they were not printed again during the Batch 01.4 run.
 
 ## Commands and results
 
-Run by the owner in Termux from the repository root:
+Run by the owner in Termux from the repository root, before commit 7022fb6:
 
-- `git pull`: succeeded; Batch 01.3 files arrived.
-- `node --version`: v26.15.1.
-- `npm --version`: 12.2.3.
-- `npm install`: added 7 packages, 0 vulnerabilities.
+- `git pull`: already up to date.
+- `npm ci`: succeeded; 7 packages, 0 vulnerabilities.
 - `npm run typecheck`: all six workspaces ran `tsc -p tsconfig.json` and printed no errors.
-- `npm ls --workspaces --depth=0`: all six workspaces detected.
-- Second `npm install`: up to date, no problems.
-- `npm ci`: succeeded, so the lockfile is consistent.
-- `git status`: only `package-lock.json` was untracked; no `node_modules` or secrets were present.
-- `git add`, `git commit`, `git push` for `package-lock.json`: succeeded (7304917).
+- `npm run workspaces:list`: all six workspaces listed.
+- `npm run validate`: succeeded (typecheck, then workspace list).
+- `git status` showed only `apps/platform-web/tsconfig.json` modified.
+- Commit and push succeeded (7022fb6).
 
 ## Work not completed
 
-- Owner approval of Batch 01.3.
-- Batch 01.4 and later: not started.
+- Owner approval of Batch 01.4.
+- Batch 01.5 and Phase 02: not started.
 
 ## Known issues and notes
 
+- `README.md` still describes Batch 01.3 as awaiting owner approval. It was outside Batch 01.4 scope and was not changed; it needs a small update with owner permission.
 - `docs/DEVELOPMENT_WORKFLOW.md` and `docs/PHASE_MANAGEMENT.md` remain in `docs/` and were not moved.
 - The directory structure is not recorded in `DECISIONS.md`; that is the owner's decision.
 - Batch 01.1 approval status is not explicitly recorded; confirm with the owner.
 - Phase 02 to 12 titles are still placeholders.
 - Keep the Termux working copy in Termux's own home folder; npm workspaces need symlinks, which shared phone storage does not support.
-- The `.gitignore` file was added to the repository in this batch.
 
 ## Decisions made
 
-D-007 and D-008 in `DECISIONS.md`, from the owner's approved Batch 01.3 instructions.
+No new decisions in Batch 01.4. Approved decisions remain D-001 to D-008 in `DECISIONS.md`.
 
 ## Exact next steps
 
 1. Inspect the actual repository first. The repository, not this file, is the source of truth.
-2. Owner reviews and approves Batch 01.3, then updates `PHASE_STATUS.md` to record approval.
-3. Wait for the owner to define the next batch. Do not begin Batch 01.4 without approval.
+2. Owner reviews and approves Batch 01.4, then updates `PHASE_STATUS.md` to record approval.
+3. Do not begin Batch 01.5 or Phase 02 without owner approval.
 
 ## Mandatory instruction
 

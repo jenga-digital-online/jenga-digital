@@ -1,6 +1,6 @@
 # Phase Status
 
-Last updated: Batch 01.3 implemented and tested, awaiting owner approval.
+Last updated: Batch 01.4 implemented and tested, awaiting owner approval.
 
 Status values: Not started, In progress, Pending verification, Implemented, Tested, Approved.
 See `docs/PHASE_MANAGEMENT.md` for definitions.
@@ -29,8 +29,9 @@ The titles below are working placeholders only. Phase scopes will be defined by 
 | Batch | Title | Status | Approved by owner | Notes |
 | --- | --- | --- | --- | --- |
 | 01.1 | Repository Governance and Project Documentation | Implemented and committed (owner to confirm approval status) | Not recorded | Files are in the repository. Update this row when the owner confirms approval. |
-| 01.2 | Monorepo Skeleton | Completed and approved | Yes | Owner reviewed the repository structure. Verified commit adeb62669709b298d55f8b1d50363a05e6d019b0, "Batch 01.2: monorepo skeleton". |
-| 01.3 | TypeScript Foundation | Implemented and tested, awaiting owner approval | No | Tested in Termux with Node v26.15.1 and npm 12.2.3: install, typecheck, workspace listing, repeat install and `npm ci` all passed. Lockfile committed in 7304917. |
+| 01.2 | Monorepo Skeleton | Completed and approved | Yes | Verified commit adeb62669709b298d55f8b1d50363a05e6d019b0, "Batch 01.2: monorepo skeleton". |
+| 01.3 | TypeScript Foundation | Completed and approved | Yes | Tested with Node v26.15.1 and npm 12.2.3. Lockfile commit 7304917; results recorded in 6954eda. |
+| 01.4 | Foundation Hardening and Validation | Implemented and tested, awaiting owner approval | No | Added DOM typings to `apps/platform-web` (commit 7022fb6). `npm ci`, `npm run typecheck`, `npm run workspaces:list` and `npm run validate` all passed in Termux. |
 
 ## Batch completion record
 
