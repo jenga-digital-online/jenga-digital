@@ -1,6 +1,6 @@
 # Phase Status
 
-Last updated: Batch 01.5 delivered, awaiting owner review.
+Last updated: Batch 01.5 approved by the owner on 21 December 2026.
 
 ## Status vocabulary
 
@@ -43,7 +43,7 @@ Rule: Phase 02 must be defined and approved by the owner before any implementati
 | 01.2 | Monorepo Skeleton | Yes | Structure only; reviewed, not code-tested | Yes | Verified commit adeb62669709b298d55f8b1d50363a05e6d019b0, "Batch 01.2: monorepo skeleton". |
 | 01.3 | TypeScript Foundation | Yes | Yes | Yes | Node v26.15.1, npm 12.2.3. Install, typecheck, workspace listing, repeat install and `npm ci` passed. Lockfile commit 7304917; results recorded in 6954eda. |
 | 01.4 | Foundation Hardening and Validation | Yes | Yes | Yes | DOM typings added to `apps/platform-web` (7022fb6). `npm ci`, `typecheck`, `workspaces:list` and `validate` passed. Results recorded in 4236893; approval recorded in 0f5707c. |
-| 01.5 | Repository Governance Completion | Yes (documentation) | Documentation only; consistency review recorded in `HANDOFF.md` | No; awaiting owner review | Documentation consistency batch. No code, dependencies or decisions changed. |
+| 01.5 | Repository Governance Completion | Yes (documentation) | Documentation only; consistency review recorded in `HANDOFF.md` | Yes | Documentation consistency batch. No code, dependencies or decisions changed. Owner approval date: 21 December 2026. Evidence: Batch 01.5 commit a2dad803d4c5313c821dfba0e571bdf0bf4f88e0; corrective documentation patch 23609a45b012307297efbae16b66e33c151fa244 (`MASTER_ARCHITECTURE.md` only). |
 
 ## Open owner decisions
 
@@ -51,7 +51,7 @@ The unresolved owner decisions are listed in `HANDOFF.md`.
 
 ## Next permitted action
 
-Owner review of Batch 01.5. After that, the owner decides whether to close Phase 01 and defines Phase 02. No implementation starts until the owner approves.
+Batch 01.5 is owner-approved (21 December 2026). The owner decides whether to confirm the Phase 01 title, whether to close Phase 01, and whether to define Phase 02. Phase 01 stays in progress. Phase 02 stays undefined and not started. No implementation starts until the owner approves.
 
 ## Batch completion record
 

@@ -14,7 +14,7 @@ Repository: https://github.com/jenga-digital-online/jenga-digital (branch `main`
 
 ## Current phase and batch
 
-Phase 01, Batch 01.5 (Repository Governance Completion). Batch 01.5 is implemented (documentation) and awaits owner review. It is not approved.
+Phase 01, Batch 01.5 (Repository Governance Completion). Batch 01.5 is implemented (documentation) and was approved by the owner on 21 December 2026 (evidence: Batch 01.5 commit a2dad803d4c5313c821dfba0e571bdf0bf4f88e0; corrective documentation patch 23609a45b012307297efbae16b66e33c151fa244, which changed only `MASTER_ARCHITECTURE.md`). It was documentation-only and was not code-tested.
 
 ## Batch status summary
 
@@ -24,7 +24,7 @@ Phase 01, Batch 01.5 (Repository Governance Completion). Batch 01.5 is implement
 | 01.2 | Yes | Structure only; reviewed | Yes |
 | 01.3 | Yes | Yes | Yes |
 | 01.4 | Yes | Yes | Yes |
-| 01.5 | Yes (documentation) | Consistency review only | No |
+| 01.5 | Yes (documentation) | Consistency review only | Yes (21 December 2026) |
 
 Details and evidence are in `PHASE_STATUS.md`.
 
@@ -49,7 +49,6 @@ Unchanged: `DECISIONS.md` (D-001 to D-008 preserved), all code, configuration an
 
 ## Work not completed
 
-- Owner review and approval of Batch 01.5.
 - Phase 02 definition: not started and not defined.
 - Application code, Cloudflare configuration, Cloudinary configuration, database and authentication do not exist.
 
@@ -73,14 +72,14 @@ None in Batch 01.5. Approved decisions remain D-001 to D-008 in `DECISIONS.md`.
 
 1. Was Batch 01.1 approved? Until the owner confirms, it stays "awaiting owner confirmation".
 2. Should the repository directory structure (established in Batch 01.2) be recorded as an approved architectural decision in `DECISIONS.md`?
-3. Does the owner confirm the Phase 01 title, and is Phase 01 closed once Batch 01.5 is approved?
+3. Does the owner confirm the Phase 01 title, and is Phase 01 closed now that Batch 01.5 is approved (21 December 2026)? Still unanswered.
 4. Should `docs/DEVELOPMENT_WORKFLOW.md` and `docs/PHASE_MANAGEMENT.md` move into `docs/development/`?
 5. When and how will Phase 02 be defined?
 
 ## Exact next steps
 
 1. Inspect the actual repository first. The repository, not this file, is the source of truth.
-2. Wait for the owner to review Batch 01.5 and answer the decisions above.
+2. Batch 01.5 is owner-approved (21 December 2026). Wait for the owner to answer the decisions above.
 3. Record the owner's answers only as the owner states them. Do not guess.
 4. Do not define or start Phase 02 and do not start any new batch without owner approval.
 
