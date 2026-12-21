@@ -2,40 +2,57 @@
 
 This document describes the intended architecture of Jenga Digital.
 
-**Reading rule:** Only items listed in `DECISIONS.md` are approved. Everything else here is **PROPOSED** and may change. Proposed items must not be built until they are approved and recorded in `DECISIONS.md`.
+**Reading rule:** Only items listed in `DECISIONS.md` are approved. Everything else here is **PROPOSED** or **ESTABLISHED (not a decision)** and may change. Proposed items must not be built until they are approved and recorded in `DECISIONS.md`.
 
 ## 1. Approved vs proposed
 
 ### Approved (see DECISIONS.md)
 
-- Jenga Digital is a modular platform with shared infrastructure built before products.
-- TypeScript is the primary language.
-- GitHub is the source of truth.
-- Development is mobile-first (Android phone).
-- Tooling roles: ChatGPT, Claude, SPCK, GitHub, Termux, Cloudflare, Cloudinary.
-- Work proceeds in phases and small batches.
+- Jenga Digital is a modular platform with shared infrastructure built before products (D-001).
+- Development is mobile-first, from an Android phone (D-002).
+- Tooling roles: ChatGPT, Claude, SPCK, GitHub, Termux, Cloudflare, Cloudinary (D-003).
+- TypeScript is the primary language (D-004).
+- GitHub is the source of truth (D-005).
+- Work proceeds in phases and small batches (D-006).
+- npm is the package manager and npm workspaces is the workspace strategy; active workspaces are `apps/*` and `packages/*` (D-007).
+- TypeScript foundation conventions: `@jenga/` private packages, shared strict `tsconfig.base.json`, a `typecheck` script per workspace (D-008).
+
+### Established, not recorded as a decision
+
+- The repository directory structure (section 3). It was established in Batch 01.2, which the owner approved. Whether it should also be recorded as an approved architectural decision is awaiting owner confirmation (see `HANDOFF.md`).
 
 ### Proposed (not yet approved)
 
-Everything in sections 3 to 9 below.
+Everything in sections 4 to 10 below.
 
 ## 2. Modular platform vision
 
 Jenga Digital is a central platform that supports many independent business systems. Each product (for example Jenga Web or Jenga Flow) should be customizable per business while reusing the same shared infrastructure.
 
-## 3. Shared infrastructure vs independent products (PROPOSED)
+## 3. Repository structure (established in Batch 01.2)
+
+- `apps/`: platform applications (`platform-web`, `platform-api`).
+- `packages/`: shared platform packages (`contracts`, `platform-core`, `ui`, `module-kit`).
+- `modules/`: future independent products, kept separate from the platform. Not an active workspace.
+- `infrastructure/`: future Cloudflare and Cloudinary configuration.
+- `docs/`: documentation (`architecture/`, `development/`, `batches/`, plus workflow documents).
+- `scripts/`: future automation and maintenance scripts.
+
+Each directory has its own `README.md`. Only placeholders exist; no platform functionality is implemented.
+
+## 4. Shared infrastructure vs independent products (PROPOSED)
 
 - **Shared infrastructure:** common services every product relies on (identity, configuration, licensing, media, integration, system registration). Built first.
 - **Independent products:** business systems built later on top of shared services. A product should not depend on the internals of another product.
 
-## 4. Multi-tenant architecture (PROPOSED)
+## 5. Multi-tenant architecture (PROPOSED)
 
 - A tenant represents one business or organization using the platform.
 - Tenant data is logically isolated from other tenants.
 - A tenant may enable one or more products.
 - Exact isolation mechanism, data model, and identifiers are not yet decided.
 
-## 5. Shared services (PROPOSED)
+## 6. Shared services (PROPOSED)
 
 - **System registration:** records which products and tenants exist and what each is enabled for.
 - **Identity:** authentication and authorization of users within tenants.
@@ -46,7 +63,7 @@ Jenga Digital is a central platform that supports many independent business syst
 
 No service has a defined interface, schema, or endpoint yet.
 
-## 6. Intended Cloudflare architecture (PROPOSED)
+## 7. Intended Cloudflare architecture (PROPOSED)
 
 - Git-connected deployment from GitHub.
 - Cloudflare Pages for frontends.
@@ -55,18 +72,19 @@ No service has a defined interface, schema, or endpoint yet.
 
 No Cloudflare project, Worker, or database has been created.
 
-## 7. Development constraints
+## 8. Development constraints
 
 - All work must be doable from an Android phone with SPCK and Termux.
 - Work is delivered in small batches with complete files.
 
-## 8. Open questions (for ChatGPT architecture specs)
+## 9. Open questions (for ChatGPT architecture specs)
 
 - Tenant isolation strategy.
 - Identity and session approach.
 - Licensing model.
-- Repository layout (single repo vs workspace layout).
+- Whether the directory structure in section 3 is recorded as an approved decision.
+- Scope of Phases 02 to 12 (undefined).
 
-## 9. Change process
+## 10. Change process
 
-Moving anything from Proposed to Approved requires the owner's approval and an entry in `DECISIONS.md`.
+Moving anything from Proposed or Established to Approved requires the owner's approval and an entry in `DECISIONS.md`.

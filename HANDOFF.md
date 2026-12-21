@@ -2,62 +2,87 @@
 
 ## Project identity
 
-Jenga Digital: a long-term modular digital business platform with shared infrastructure and future independent products. Owner works from an Android phone (SPCK, GitHub, Termux). Primary language: TypeScript. Cloudflare (Pages, Workers, D1) and Cloudinary are the approved services.
+Jenga Digital: a long-term modular digital business platform with shared infrastructure and future independent products. Owner works from an Android phone (SPCK, GitHub, Termux). Primary language: TypeScript. Package manager: npm with npm workspaces. Cloudflare (Pages, Workers, D1) and Cloudinary are the approved services but are not configured.
 
 Repository: https://github.com/jenga-digital-online/jenga-digital (branch `main`)
 
 ## Access status
 
 - GitHub access works for the owner; commits and pushes succeed from both SPCK and Termux.
-- ChatGPT has directly inspected the repository through its connected GitHub integration, and that inspection independently confirmed the committed structure.
+- ChatGPT has directly inspected the repository through its connected GitHub integration.
 - Some Claude sessions cannot reach GitHub or run npm. Do not assume access either way: inspect the repository, and report what you could not check.
 
 ## Current phase and batch
 
-Phase 01. Batches 01.2, 01.3 and 01.4 are completed and approved. No further batch is in progress. The next batch has not been defined.
+Phase 01, Batch 01.5 (Repository Governance Completion). Batch 01.5 is implemented (documentation) and awaits owner review. It is not approved.
 
-## Batch 01.3 outcome
+## Batch status summary
 
-- npm workspaces over `apps/*` and `packages/*`; six private `@jenga/*` workspaces; TypeScript shared from the root.
-- Tested in Termux with Node v26.15.1 and npm 12.2.3. Lockfile commit: 7304917. Results recorded in commit 6954eda.
-- Approved by the owner.
+| Batch | Implemented | Tested | Approved by owner |
+| --- | --- | --- | --- |
+| 01.1 | Yes | Documentation only | Not recorded; awaiting owner confirmation |
+| 01.2 | Yes | Structure only; reviewed | Yes |
+| 01.3 | Yes | Yes | Yes |
+| 01.4 | Yes | Yes | Yes |
+| 01.5 | Yes (documentation) | Consistency review only | No |
 
-## Batch 01.4 outcome
+Details and evidence are in `PHASE_STATUS.md`.
 
-- Objective: harden and validate the existing foundation without adding functionality.
-- Change: `apps/platform-web/tsconfig.json` now sets `lib` to ES2022, DOM and DOM.Iterable. `tsconfig.base.json` is unchanged.
-- Consistency review: no other inconsistencies were identified.
-- Commits: 7022fb6 ("Batch 01.4: add DOM typings to platform-web") and 4236893 ("Batch 01.4: record validation results").
-- Validation in Termux (`npm ci`, `npm run typecheck`, `npm run workspaces:list`, `npm run validate`): all passed with no errors.
-- Approved by the owner.
+## Objective of the batch
 
-## Tested versions
+Close the remaining Phase 01 documentation and governance gaps before Phase 02 is defined. Documentation consistency only.
 
-Node.js v26.15.1 and npm 12.2.3 (Termux on Android). Recorded in the Batch 01.3 test run on the same installation.
+## Files created or modified
+
+Modified: `README.md`, `HANDOFF.md`, `PHASE_STATUS.md`, `MASTER_ARCHITECTURE.md`, `docs/PHASE_MANAGEMENT.md`, `docs/DEVELOPMENT_WORKFLOW.md`.
+
+Unchanged: `DECISIONS.md` (D-001 to D-008 preserved), all code, configuration and package files.
+
+## Work completed
+
+- Replaced the undefined status "Completed" with separate implemented, tested and approved records.
+- Updated `MASTER_ARCHITECTURE.md`: added approved D-007 and D-008, documented the directory structure as established in Batch 01.2 (not as an approved decision), and updated the open questions.
+- Restored the `HANDOFF.md` headings required by `docs/PHASE_MANAGEMENT.md`.
+- Updated `docs/DEVELOPMENT_WORKFLOW.md` (Termux, commit practice, roles, sessions without repository access) and `docs/PHASE_MANAGEMENT.md` (status vocabulary, approval rules, governance rules).
+- Marked Phases 02 to 12 as undefined placeholders and recorded that each phase must be defined and approved before implementation.
+- Left Batch 01.1 as awaiting owner confirmation, because no approval evidence is recorded.
 
 ## Work not completed
 
-- Batch 01.5 and Phase 02: not started and not yet defined.
-- Application code, Cloudflare configuration, Cloudinary configuration, database and authentication do not exist yet.
+- Owner review and approval of Batch 01.5.
+- Phase 02 definition: not started and not defined.
+- Application code, Cloudflare configuration, Cloudinary configuration, database and authentication do not exist.
 
-## Known issues and notes
+## Tests and results
+
+- Consistency review of the documents across README, HANDOFF, PHASE_STATUS, DECISIONS, MASTER_ARCHITECTURE and the two docs/ files. Limitation: it was performed on the document texts available to the authoring session, not through a live repository inspection. The owner or ChatGPT should compare `git diff` against the repository.
+- No code tests were run. The batch changes documentation only, so `npm run validate` is unaffected. Last recorded validation: Batch 01.4, all passed.
+
+## Known issues
 
 - `docs/DEVELOPMENT_WORKFLOW.md` and `docs/PHASE_MANAGEMENT.md` remain in `docs/` and were not moved.
-- The directory structure is not recorded in `DECISIONS.md`; that is the owner's decision.
-- Batch 01.1 approval status is not explicitly recorded; confirm with the owner.
-- Phase 02 to 12 titles are still placeholders.
+- The Phase 01 title ("Repository governance and foundation") is a working title written by an implementation agent, not an owner-defined title.
+- Phase 02 to 12 titles are undefined placeholders.
 - Keep the Termux working copy in Termux's own home folder; npm workspaces need symlinks, which shared phone storage does not support.
-- Termux is a practical way to write files: use `cat > path << 'EOF'` blocks, and run commands one at a time.
 
 ## Decisions made
 
-No new decisions in Batch 01.4. Approved decisions remain D-001 to D-008 in `DECISIONS.md`.
+None in Batch 01.5. Approved decisions remain D-001 to D-008 in `DECISIONS.md`.
+
+## Owner decisions still required
+
+1. Was Batch 01.1 approved? Until the owner confirms, it stays "awaiting owner confirmation".
+2. Should the repository directory structure (established in Batch 01.2) be recorded as an approved architectural decision in `DECISIONS.md`?
+3. Does the owner confirm the Phase 01 title, and is Phase 01 closed once Batch 01.5 is approved?
+4. Should `docs/DEVELOPMENT_WORKFLOW.md` and `docs/PHASE_MANAGEMENT.md` move into `docs/development/`?
+5. When and how will Phase 02 be defined?
 
 ## Exact next steps
 
 1. Inspect the actual repository first. The repository, not this file, is the source of truth.
-2. Wait for the owner to define the next batch (Batch 01.5 or Phase 02).
-3. Do not begin any new batch without owner approval.
+2. Wait for the owner to review Batch 01.5 and answer the decisions above.
+3. Record the owner's answers only as the owner states them. Do not guess.
+4. Do not define or start Phase 02 and do not start any new batch without owner approval.
 
 ## Mandatory instruction
 

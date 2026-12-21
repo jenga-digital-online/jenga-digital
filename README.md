@@ -27,27 +27,31 @@ Possible future products (not yet approved or started):
 | Source control and documentation | GitHub (source of truth) |
 | Hosting and deployment | Cloudflare (Git-connected): Pages, Workers, D1 |
 | Shared media | Cloudinary |
-| Manual editing and Git | SPCK Editor (Android) |
+| Manual editing and Git | SPCK Editor and Termux (Android) |
 | Testing, builds, debugging | Termux (Android) |
 | Architecture, specs, review | ChatGPT |
 | Implementation in small batches | Claude |
 
 Installed so far: TypeScript, via npm workspaces. Cloudflare, Cloudinary and all other services are not yet configured.
 
-Tested with Node.js v26.15.1 and npm 12.2.3 in Termux.
+Last recorded validation: Node.js v26.15.1 and npm 12.2.3 in Termux (Batches 01.3 and 01.4).
 
 ## Current development status
 
-- Current phase: Phase 01 (in progress)
-- Batch 01.1 (documentation): implemented and committed; see `PHASE_STATUS.md` for its approval status.
-- Batch 01.2 (monorepo skeleton): completed and approved.
-- Batch 01.3 (TypeScript foundation): completed and approved.
-- Batch 01.4 (foundation hardening and validation): completed and approved.
+Full details and evidence are in `PHASE_STATUS.md`.
+
+- Current phase: Phase 01 (in progress).
+- Batch 01.1 (documentation): implemented; approval not recorded, awaiting owner confirmation.
+- Batch 01.2 (monorepo skeleton): implemented and approved.
+- Batch 01.3 (TypeScript foundation): implemented, tested and approved.
+- Batch 01.4 (foundation hardening and validation): implemented, tested and approved.
+- Batch 01.5 (repository governance completion): implemented (documentation), awaiting owner review.
+- Phases 02 to 12 are undefined placeholders. Phase 02 must be defined and approved by the owner before any implementation begins.
 - No application code, database, or deployment exists yet.
 
 ## Repository structure
 
-This structure was established in Batch 01.2 and contains placeholders only.
+This structure was established in Batch 01.2 and contains placeholders only. It is not yet recorded as an approved architectural decision; see `HANDOFF.md`.
 
 | Directory | Purpose |
 | --- | --- |
@@ -79,8 +83,8 @@ Workspaces: `@jenga/platform-web`, `@jenga/platform-api`, `@jenga/contracts`, `@
 | `MASTER_ARCHITECTURE.md` | Platform vision, with approved vs proposed architecture clearly separated |
 | `PHASE_STATUS.md` | Status of all 12 infrastructure phases and each batch |
 | `DECISIONS.md` | Approved decisions only |
-| `HANDOFF.md` | Current state and exact next steps for the next Claude account |
-| `docs/DEVELOPMENT_WORKFLOW.md` | Roles and the manual mobile workflow |
-| `docs/PHASE_MANAGEMENT.md` | Phase/batch system, acceptance criteria, handoff rules |
+| `HANDOFF.md` | Current state, owner decisions required, and next steps for the next Claude account |
+| `docs/DEVELOPMENT_WORKFLOW.md` | Roles and the mobile workflow |
+| `docs/PHASE_MANAGEMENT.md` | Phase/batch system, status vocabulary, approval and handoff rules |
 
-New contributors and new Claude accounts should read `HANDOFF.md` first, then `PHASE_STATUS.md`, and must inspect the actual repository before changing anything.
+New contributors and new Claude accounts should read `HANDOFF.md` first, then `PHASE_STATUS.md`, and must inspect the actual repository before changing anything. No batch or phase may start without owner approval.
