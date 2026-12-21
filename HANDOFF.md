@@ -14,7 +14,7 @@ Repository: https://github.com/jenga-digital-online/jenga-digital (branch `main`
 
 ## Current phase and batch
 
-Phase 01, Batch 01.5 (Repository Governance Completion). Batch 01.5 is implemented (documentation) and was approved by the owner on 21 December 2026 (evidence: Batch 01.5 commit a2dad803d4c5313c821dfba0e571bdf0bf4f88e0; corrective documentation patch 23609a45b012307297efbae16b66e33c151fa244, which changed only `MASTER_ARCHITECTURE.md`). It was documentation-only and was not code-tested.
+Phase 01 ("Repository Governance and Foundation") is closed by owner decision on 21 December 2026. The last batch was Batch 01.5 (Repository Governance Completion). Batch 01.5 is implemented (documentation) and was approved by the owner on 21 December 2026 (evidence: Batch 01.5 commit a2dad803d4c5313c821dfba0e571bdf0bf4f88e0; corrective documentation patch 23609a45b012307297efbae16b66e33c151fa244, which changed only `MASTER_ARCHITECTURE.md`). It was documentation-only and was not code-tested. The owner confirmed the Phase 01 title as "Repository Governance and Foundation" and closed Phase 01 on 21 December 2026. Closing the phase does not change batch approval records: Batch 01.1 remains awaiting owner confirmation, and Batches 01.2 to 01.5 remain approved. Phase 02 has not been defined or approved and has not started.
 
 ## Batch status summary
 
@@ -56,11 +56,12 @@ Unchanged: `DECISIONS.md` (D-001 to D-008 preserved), all code, configuration an
 
 - Consistency review of the documents across README, HANDOFF, PHASE_STATUS, DECISIONS, MASTER_ARCHITECTURE and the two docs/ files. Limitation: it was performed on the document texts available to the authoring session, not through a live repository inspection. The owner or ChatGPT should compare `git diff` against the repository.
 - No code tests were run. The batch changes documentation only, so `npm run validate` is unaffected. Last recorded validation: Batch 01.4, all passed.
+- Phase 01 closure record (21 December 2026): `PHASE_STATUS.md` and `HANDOFF.md` record the confirmed title and the closure, and `docs/PHASE_MANAGEMENT.md` documents that Closed is a phase lifecycle status. Documentation only; no code tests were run.
 
 ## Known issues
 
 - `docs/DEVELOPMENT_WORKFLOW.md` and `docs/PHASE_MANAGEMENT.md` remain in `docs/` and were not moved.
-- The Phase 01 title ("Repository governance and foundation") is a working title written by an implementation agent, not an owner-defined title.
+- Phase 01 is closed. Its title is confirmed as "Repository Governance and Foundation" (owner, 21 December 2026).
 - Phase 02 to 12 titles are undefined placeholders.
 - Keep the Termux working copy in Termux's own home folder; npm workspaces need symlinks, which shared phone storage does not support.
 
@@ -72,14 +73,14 @@ None in Batch 01.5. Approved decisions remain D-001 to D-008 in `DECISIONS.md`.
 
 1. Was Batch 01.1 approved? Until the owner confirms, it stays "awaiting owner confirmation".
 2. Should the repository directory structure (established in Batch 01.2) be recorded as an approved architectural decision in `DECISIONS.md`?
-3. Does the owner confirm the Phase 01 title, and is Phase 01 closed now that Batch 01.5 is approved (21 December 2026)? Still unanswered.
+3. Answered on 21 December 2026: the owner confirmed the Phase 01 title as "Repository Governance and Foundation" and closed Phase 01.
 4. Should `docs/DEVELOPMENT_WORKFLOW.md` and `docs/PHASE_MANAGEMENT.md` move into `docs/development/`?
 5. When and how will Phase 02 be defined?
 
 ## Exact next steps
 
 1. Inspect the actual repository first. The repository, not this file, is the source of truth.
-2. Batch 01.5 is owner-approved (21 December 2026). Wait for the owner to answer the decisions above.
+2. Phase 01 is closed (owner decision, 21 December 2026) and Batch 01.5 is owner-approved. Phase 02 has not been defined or approved. Wait for the owner to answer the remaining decisions above (1, 2, 4 and 5).
 3. Record the owner's answers only as the owner states them. Do not guess.
 4. Do not define or start Phase 02 and do not start any new batch without owner approval.
 

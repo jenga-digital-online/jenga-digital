@@ -22,6 +22,8 @@ These terms are not interchangeable, and "completed" is not a status.
 
 A batch moves through these in order. Status must never claim more than has actually happened, and approval must not be recorded without evidence (an explicit owner statement). If approval evidence is missing, the batch stays "awaiting owner confirmation".
 
+**Closed** is a phase lifecycle status, not a batch status. A phase is closed only by an explicit owner decision. Closing a phase does not change the implemented, tested or approved records of its batches: a batch the owner has not confirmed stays "awaiting owner confirmation" after its phase is closed.
+
 ## Governance rules
 
 - The owner approves batches and decides architecture. Claude and ChatGPT never mark an approval on the owner's behalf.

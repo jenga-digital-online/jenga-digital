@@ -1,6 +1,6 @@
 # Phase Status
 
-Last updated: Batch 01.5 approved by the owner on 21 December 2026.
+Last updated: Phase 01 title confirmed and Phase 01 closed by the owner on 21 December 2026.
 
 ## Status vocabulary
 
@@ -11,6 +11,7 @@ These terms are not interchangeable. See `docs/PHASE_MANAGEMENT.md`.
 - Implemented: the work has been written and delivered.
 - Tested: the work has been run or checked, and the results are recorded.
 - Approved: the owner has verified and accepted it. Only the owner approves.
+- Closed: a phase lifecycle status, set only by an explicit owner decision. It does not change the approval records of the phase batches.
 
 "Completed" is not a status. A batch is described by whether it is implemented, tested and approved.
 
@@ -20,7 +21,7 @@ There are 12 infrastructure phases. Only Phase 01 has any definition. Phases 02 
 
 | Phase | Title | Definition status | Status |
 | --- | --- | --- | --- |
-| 01 | Repository governance and foundation | Defined; working title, owner to confirm | In progress |
+| 01 | Repository Governance and Foundation | Defined; title confirmed by the owner on 21 December 2026 | Closed |
 | 02 | To be defined | Placeholder, undefined | Not started |
 | 03 | To be defined | Placeholder, undefined | Not started |
 | 04 | To be defined | Placeholder, undefined | Not started |
@@ -34,6 +35,8 @@ There are 12 infrastructure phases. Only Phase 01 has any definition. Phases 02 
 | 12 | To be defined | Placeholder, undefined | Not started |
 
 Rule: Phase 02 must be defined and approved by the owner before any implementation begins. The same applies to every later phase.
+
+Phase 01 closure: on 21 December 2026 the owner confirmed the Phase 01 title as "Repository Governance and Foundation" and closed Phase 01. Closing a phase does not change the individual batch approval records: Batch 01.1 remains awaiting owner confirmation, and Batches 01.2 to 01.5 remain approved.
 
 ## Phase 01 batches
 
@@ -51,7 +54,7 @@ The unresolved owner decisions are listed in `HANDOFF.md`.
 
 ## Next permitted action
 
-Batch 01.5 is owner-approved (21 December 2026). The owner decides whether to confirm the Phase 01 title, whether to close Phase 01, and whether to define Phase 02. Phase 01 stays in progress. Phase 02 stays undefined and not started. No implementation starts until the owner approves.
+Phase 01 is closed (owner decision, 21 December 2026). Phase 02 is undefined and not started, and Phases 03 to 12 are undefined placeholders. The next action belongs to the owner: define and approve Phase 02. No implementation starts until the owner approves. Batch 01.1 remains awaiting owner confirmation.
 
 ## Batch completion record
 
