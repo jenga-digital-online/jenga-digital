@@ -40,8 +40,9 @@ Tested with Node.js v26.15.1 and npm 12.2.3 in Termux.
 
 - Current phase: Phase 01 (in progress)
 - Batch 01.1 (documentation): implemented and committed; see `PHASE_STATUS.md` for its approval status.
-- Batch 01.2 (monorepo skeleton): implemented, verified and approved by owner.
-- Batch 01.3 (TypeScript foundation): implemented and tested; awaiting owner approval.
+- Batch 01.2 (monorepo skeleton): completed and approved.
+- Batch 01.3 (TypeScript foundation): completed and approved.
+- Batch 01.4 (foundation hardening and validation): completed and approved.
 - No application code, database, or deployment exists yet.
 
 ## Repository structure
@@ -66,6 +67,7 @@ The repository uses npm workspaces (`apps/*` and `packages/*`). Run these from t
 - `npm install` installs dependencies.
 - `npm run typecheck` type-checks every workspace.
 - `npm run workspaces:list` lists the six workspaces.
+- `npm run validate` runs the type check and lists the workspaces.
 
 Workspaces: `@jenga/platform-web`, `@jenga/platform-api`, `@jenga/contracts`, `@jenga/platform-core`, `@jenga/ui`, `@jenga/module-kit`. They contain only placeholder source files.
 
