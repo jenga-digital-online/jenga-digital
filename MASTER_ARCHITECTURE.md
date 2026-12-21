@@ -20,6 +20,7 @@ This document describes the intended architecture of Jenga Digital.
 ### Established, not recorded as a decision
 
 - The repository directory structure (section 3). It was established in Batch 01.2, which the owner approved. Whether it should also be recorded as an approved architectural decision is awaiting owner confirmation (see `HANDOFF.md`).
+- Phase 02 ("Core Platform Architecture") is defined and its scope approved by the owner on 21 December 2026, as a documentation-only phase. It has not started. See `PHASE_STATUS.md` and `docs/architecture/PHASE_02_SPECIFICATION.md`. The scope is approved; the architecture it produces is PROPOSED until recorded in `DECISIONS.md`.
 
 ### Proposed (not yet approved, except where marked Approved)
 
@@ -87,7 +88,7 @@ No Cloudflare project, Worker, or database has been created.
 - Identity and session approach.
 - Licensing model.
 - Whether the directory structure in section 3 is recorded as an approved decision.
-- Scope of Phases 02 to 12 (undefined).
+- Scope of Phases 03 to 12 (undefined). Phase 02 is defined (documentation only, not started); its open architecture questions O-01 to O-07 are in `docs/architecture/PHASE_02_SPECIFICATION.md`.
 
 ## 10. Change process
 

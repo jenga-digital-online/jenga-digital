@@ -40,13 +40,14 @@ Last recorded validation: Node.js v26.15.1 and npm 12.2.3 in Termux (Batches 01.
 
 Full details and evidence are in `PHASE_STATUS.md`.
 
-- Current phase: Phase 01 (in progress).
+- Phase 01 (Repository Governance and Foundation): closed by the owner on 21 December 2026.
+- Phase 02 (Core Platform Architecture): defined and approved by the owner on 21 December 2026 as a documentation-only phase. Implementation has not started, and Batch 02.1 needs the owner's explicit authorization.
 - Batch 01.1 (documentation): implemented; approval not recorded, awaiting owner confirmation.
 - Batch 01.2 (monorepo skeleton): implemented and approved.
 - Batch 01.3 (TypeScript foundation): implemented, tested and approved.
 - Batch 01.4 (foundation hardening and validation): implemented, tested and approved.
-- Batch 01.5 (repository governance completion): implemented (documentation), awaiting owner review.
-- Phases 02 to 12 are undefined placeholders. Phase 02 must be defined and approved by the owner before any implementation begins.
+- Batch 01.5 (repository governance completion): implemented (documentation) and approved by the owner on 21 December 2026.
+- Phases 03 to 12 are undefined placeholders. Each phase must be defined and approved by the owner before any implementation begins.
 - No application code, database, or deployment exists yet.
 
 ## Repository structure
@@ -86,5 +87,6 @@ Workspaces: `@jenga/platform-web`, `@jenga/platform-api`, `@jenga/contracts`, `@
 | `HANDOFF.md` | Current state, owner decisions required, and next steps for the next Claude account |
 | `docs/DEVELOPMENT_WORKFLOW.md` | Roles and the mobile workflow |
 | `docs/PHASE_MANAGEMENT.md` | Phase/batch system, status vocabulary, approval and handoff rules |
+| `docs/architecture/PHASE_02_SPECIFICATION.md` | Formal Phase 02 definition (documentation only; Phase 02 not started) |
 
 New contributors and new Claude accounts should read `HANDOFF.md` first, then `PHASE_STATUS.md`, and must inspect the actual repository before changing anything. No batch or phase may start without owner approval.

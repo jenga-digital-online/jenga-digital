@@ -1,0 +1,109 @@
+# Phase 02 Specification: Core Platform Architecture
+
+**Status:** Defined. Scope approved by the owner on 21 December 2026. Lifecycle status: **Not started**.
+**Nature:** documentation only. No application code, dependencies, configuration, database or deployment.
+**Batch 02.1 has not started.** The owner must explicitly authorize it.
+
+**Reading rule:** Approval of this phase's scope does not approve any architecture proposed in these documents. Only `DECISIONS.md` records approved decisions. Anything not recorded there is **PROPOSED**.
+
+## 1. Objective
+
+Define the conceptual architecture of Jenga Digital as a central modular platform supporting multiple independent business systems. Establish the core domain concepts, their relationships, the boundaries between shared platform infrastructure and independent products, and the architectural principles that will guide subsequent infrastructure phases.
+
+The architecture must accommodate businesses using multiple Jenga products without requiring unrelated or duplicated organizational identities.
+
+## 2. Scope
+
+The phase establishes:
+
+1. Platform identity and domain terminology.
+2. The conceptual core entities and their responsibilities.
+3. Relationships between customers, organizations, tenants and users.
+4. The conceptual organization/tenant and multi-system model.
+5. The relationship between the central platform and independent products.
+6. Architectural boundaries and invariants.
+7. Unresolved architectural questions and proposed alternatives.
+8. A documented basis for the subsequent infrastructure phases.
+
+Where relationships are undecided, the documents record alternatives and trade-offs. They do not silently select one.
+
+## 3. Exclusions
+
+Phase 02 does not implement or finalize the following. The phase numbers are indicative only; Phases 03 to 12 are not yet defined or approved.
+
+| Excluded work | Indicative later phase |
+| --- | --- |
+| Actual D1 database schema and migrations | 03 |
+| Authentication and authorization implementation | 04 |
+| System registration service | 05 |
+| Configuration engine | 06 |
+| Media infrastructure | 07 |
+| Licensing and entitlement implementation | 08 |
+| API and integration implementation | 09 |
+
+Phase 02 also does not: add application functionality, create tables or migrations, add dependencies, configure Cloudflare or Cloudinary, implement authentication, create product modules, or start Phase 03 or any later phase.
+
+## 4. Planned deliverables
+
+| Document | Purpose | State |
+| --- | --- | --- |
+| `PHASE_02_SPECIFICATION.md` | Formal phase definition (this file) | Defined |
+| `PLATFORM_OVERVIEW.md` | Platform vision, shared vs independent, diagram, example | Planning draft (PROPOSED) |
+| `DOMAIN_MODEL.md` | Entities, relationships, distinctions, open questions | Planning draft (PROPOSED) |
+| `CORE_CONCEPTS.md` | Definitions of the nine core concepts | Planning draft (PROPOSED) |
+| `PLATFORM_BOUNDARIES.md` | Shared vs product responsibilities and coupling rules | Planning draft (PROPOSED) |
+
+The four supporting documents are initial drafts. They are developed and reviewed in the batches below.
+
+## 5. Batch plan
+
+| Batch | Title | Main objective | Status |
+| --- | --- | --- | --- |
+| 02.1 | Platform Vision and Domain Terminology | Establish consistent terminology and platform vision | Not started |
+| 02.2 | Core Entities and Conceptual Relationships | Define the domain entities and their relationships | Not started |
+| 02.3 | Organization, Tenant and Multi-System Model | Establish the conceptual organizational and multi-system model | Not started |
+| 02.4 | Platform and Product Boundaries | Define shared infrastructure and independent product boundaries | Not started |
+| 02.5 | Architecture Review and Phase Closure | Reconcile documents, review decisions and prepare Phase 02 closure | Not started |
+
+Under D-006, work does not continue to the next batch until the owner approves. The owner must explicitly authorize the start of each batch, beginning with 02.1.
+
+## 6. Acceptance criteria for Phase 02
+
+For owner review at Batch 02.5:
+
+1. The five documents exist and use the same terminology.
+2. The nine core concepts are defined and are not used interchangeably.
+3. The organization, tenant and multi-system model is documented with alternatives and trade-offs for every undecided point.
+4. Shared platform and independent product boundaries are documented.
+5. Every architectural question that needs an owner decision is listed as an open decision.
+6. No unapproved architecture is presented as approved, and `DECISIONS.md` contains only owner-approved entries.
+7. No code, dependencies, configuration or database files were changed.
+8. The owner decides which proposals, if any, become approved decisions, and the owner closes the phase.
+
+## 7. Dependencies and relationship to later phases
+
+- Depends on Phase 01 being closed (closed by the owner on 21 December 2026) and on approved decisions D-001 to D-008.
+- Phase 02 outputs are a documented basis for later infrastructure phases. They do not bind those phases until the owner approves decisions.
+- Phases 03 to 12 remain undefined and Not started.
+
+## 8. Decision discipline
+
+- `DECISIONS.md` is not changed by this phase definition. D-001 to D-008 are preserved.
+- Unapproved architecture is labelled **PROPOSED**.
+- A conceptual model is not a binding implementation requirement.
+
+## 9. Open decisions register
+
+All items are open and need an owner decision. Alternatives and trade-offs are in `DOMAIN_MODEL.md`.
+
+| ID | Question |
+| --- | --- |
+| O-01 | How is a Customer related to an Organization? |
+| O-02 | Is an Organization the same thing as a Tenant, or distinct? |
+| O-03 | Where does the data isolation boundary sit: per organization, per system instance, or a hybrid? |
+| O-04 | Is a User identity global across organizations, or scoped to one organization? |
+| O-05 | At what level does a Subscription apply: organization, system instance, or feature? |
+| O-06 | May one organization hold more than one instance of the same system? |
+| O-07 | Does a System instance have its own tenant boundary, or sit inside the organization's? |
+
+Note: section 5 of `MASTER_ARCHITECTURE.md` (PROPOSED) says a tenant represents one business or organization. That treats O-02 as decided. It is not decided, and Batch 02.3 is expected to review it.
