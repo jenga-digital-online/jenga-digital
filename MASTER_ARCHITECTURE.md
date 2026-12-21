@@ -21,7 +21,7 @@ This document describes the intended architecture of Jenga Digital.
 
 - The repository directory structure (section 3). It was established in Batch 01.2, which the owner approved. Whether it should also be recorded as an approved architectural decision is awaiting owner confirmation (see `HANDOFF.md`).
 
-### Proposed (not yet approved)
+### Proposed (not yet approved, except where marked Approved)
 
 Everything in sections 4 to 10 below.
 
@@ -73,6 +73,10 @@ No service has a defined interface, schema, or endpoint yet.
 No Cloudflare project, Worker, or database has been created.
 
 ## 8. Development constraints
+
+> **Approved (D-002, D-006):** Development must be mobile-first and doable from an Android phone; work proceeds in small batches.
+> All other items in this section remain proposed and not yet approved.
+
 
 - All work must be doable from an Android phone with SPCK and Termux.
 - Work is delivered in small batches with complete files.
