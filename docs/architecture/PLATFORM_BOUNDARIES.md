@@ -1,6 +1,6 @@
 # Platform Boundaries
 
-**Status:** Planning draft for Phase 02 (not started). Everything here is **PROPOSED**. None of it is binding until the owner approves it and it is recorded in `DECISIONS.md`.
+**Status:** Preliminary planning draft, PROPOSED and not owner-approved, pending refinement and review in Batch 02.4 (not started; this draft does not mean the batch has started, been implemented or been approved). Everything here is **PROPOSED**. None of it is binding until the owner approves it and it is recorded in `DECISIONS.md`.
 
 ## 1. Shared platform responsibilities (PROPOSED)
 

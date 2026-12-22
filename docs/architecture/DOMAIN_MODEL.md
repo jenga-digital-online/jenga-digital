@@ -1,6 +1,6 @@
 # Domain Model
 
-**Status:** Planning draft for Phase 02 (not started). Everything here is **PROPOSED**. Definitions are in `CORE_CONCEPTS.md`. Open decisions use the IDs in `PHASE_02_SPECIFICATION.md`.
+**Status:** Preliminary planning draft, PROPOSED and not owner-approved, pending refinement and review in Batches 02.2 and 02.3 (not started; this draft does not mean either batch has started, been implemented or been approved). Everything here is **PROPOSED**. Definitions are in `CORE_CONCEPTS.md`. Open decisions use the IDs in `PHASE_02_SPECIFICATION.md`.
 
 ## 1. Core entities
 

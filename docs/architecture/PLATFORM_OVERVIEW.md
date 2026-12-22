@@ -1,6 +1,6 @@
 # Platform Overview
 
-**Status:** Planning draft for Phase 02 (not started). Everything here is **PROPOSED** unless it cites an approved decision. See `PHASE_02_SPECIFICATION.md`.
+**Status:** Preliminary planning draft, PROPOSED and not owner-approved, pending refinement and review in the relevant Phase 02 batches (not started; this draft does not mean any batch has started, been implemented or been approved). Everything here is **PROPOSED** unless it cites an approved decision. See `PHASE_02_SPECIFICATION.md`.
 
 ## 1. Vision
 

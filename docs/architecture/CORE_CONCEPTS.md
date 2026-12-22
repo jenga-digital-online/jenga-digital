@@ -1,6 +1,6 @@
 # Core Concepts
 
-**Status:** Planning draft for Phase 02 (not started). The definitions are **PROPOSED** working definitions, to be settled in Batch 02.1. Terms are not interchangeable. Use each one only in its defined sense.
+**Status:** Preliminary planning draft, PROPOSED and not owner-approved, pending refinement and review in Batch 02.1 (not started; this draft does not mean the batch has started, been implemented or been approved). The definitions are **PROPOSED** working definitions, to be settled in Batch 02.1. Terms are not interchangeable. Use each one only in its defined sense.
 
 ## 1. Jenga Digital platform
 The central, shared foundation. It provides shared infrastructure that independent systems rely on (D-001). It is not itself a business product.

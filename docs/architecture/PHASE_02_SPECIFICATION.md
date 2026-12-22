@@ -29,17 +29,17 @@ Where relationships are undecided, the documents record alternatives and trade-o
 
 ## 3. Exclusions
 
-Phase 02 does not implement or finalize the following. The phase numbers are indicative only; Phases 03 to 12 are not yet defined or approved.
+Phase 02 does not implement or finalize the following. The later-phase mapping below follows the owner-agreed roadmap titles and is indicative only; Phases 03 to 12 have agreed titles but no detailed specification, and are Not started.
 
 | Excluded work | Indicative later phase |
 | --- | --- |
-| Actual D1 database schema and migrations | 03 |
-| Authentication and authorization implementation | 04 |
-| System registration service | 05 |
-| Configuration engine | 06 |
-| Media infrastructure | 07 |
-| Licensing and entitlement implementation | 08 |
-| API and integration implementation | 09 |
+| Actual D1 database schema and migrations | 03 (Database and Data Architecture) |
+| Authentication and authorization implementation | 04 (Identity and Access Management) |
+| System registration service | 05 (System Registration and Lifecycle) |
+| Configuration engine | 06 (Customization and Configuration Engine) |
+| Media infrastructure | 07 (Media and File Infrastructure) |
+| Licensing and entitlement implementation | 08 (Licensing, Plans and Entitlements) |
+| API and integration implementation | 09 (Platform APIs and Integration Framework) |
 
 Phase 02 also does not: add application functionality, create tables or migrations, add dependencies, configure Cloudflare or Cloudinary, implement authentication, create product modules, or start Phase 03 or any later phase.
 
@@ -48,12 +48,12 @@ Phase 02 also does not: add application functionality, create tables or migratio
 | Document | Purpose | State |
 | --- | --- | --- |
 | `PHASE_02_SPECIFICATION.md` | Formal phase definition (this file) | Defined |
-| `PLATFORM_OVERVIEW.md` | Platform vision, shared vs independent, diagram, example | Planning draft (PROPOSED) |
-| `DOMAIN_MODEL.md` | Entities, relationships, distinctions, open questions | Planning draft (PROPOSED) |
-| `CORE_CONCEPTS.md` | Definitions of the nine core concepts | Planning draft (PROPOSED) |
-| `PLATFORM_BOUNDARIES.md` | Shared vs product responsibilities and coupling rules | Planning draft (PROPOSED) |
+| `PLATFORM_OVERVIEW.md` | Platform vision, shared vs independent, diagram, example | Preliminary planning draft (PROPOSED, not owner-approved) |
+| `DOMAIN_MODEL.md` | Entities, relationships, distinctions, open questions | Preliminary planning draft (PROPOSED, not owner-approved) |
+| `CORE_CONCEPTS.md` | Definitions of the nine core concepts | Preliminary planning draft (PROPOSED, not owner-approved) |
+| `PLATFORM_BOUNDARIES.md` | Shared vs product responsibilities and coupling rules | Preliminary planning draft (PROPOSED, not owner-approved) |
 
-The four supporting documents are initial drafts. They are developed and reviewed in the batches below.
+The four supporting documents are planned deliverables. They exist as preliminary drafts and are to be refined and reviewed in the batches below. Their existence does not mean that any batch has started, been implemented or been approved.
 
 ## 5. Batch plan
 
@@ -84,7 +84,7 @@ For owner review at Batch 02.5:
 
 - Depends on Phase 01 being closed (closed by the owner on 21 December 2026) and on approved decisions D-001 to D-008.
 - Phase 02 outputs are a documented basis for later infrastructure phases. They do not bind those phases until the owner approves decisions.
-- Phases 03 to 12 remain undefined and Not started.
+- Phases 03 to 12 have owner-agreed roadmap titles (see `PHASE_STATUS.md`) but no detailed specification. They remain Not started and are not approved for implementation.
 
 ## 8. Decision discipline
 
@@ -106,4 +106,4 @@ All items are open and need an owner decision. Alternatives and trade-offs are i
 | O-06 | May one organization hold more than one instance of the same system? |
 | O-07 | Does a System instance have its own tenant boundary, or sit inside the organization's? |
 
-Note: section 5 of `MASTER_ARCHITECTURE.md` (PROPOSED) says a tenant represents one business or organization. That treats O-02 as decided. It is not decided, and Batch 02.3 is expected to review it.
+Note: section 5 of `MASTER_ARCHITECTURE.md` (PROPOSED) says a tenant represents one business or organization. That treats O-02 as decided. It is not decided, and Batch 02.3 is expected to review it. A note in that section records this.

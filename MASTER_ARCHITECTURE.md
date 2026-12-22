@@ -21,6 +21,8 @@ This document describes the intended architecture of Jenga Digital.
 
 - The repository directory structure (section 3). It was established in Batch 01.2, which the owner approved. Whether it should also be recorded as an approved architectural decision is awaiting owner confirmation (see `HANDOFF.md`).
 - Phase 02 ("Core Platform Architecture") is defined and its scope approved by the owner on 21 December 2026, as a documentation-only phase. It has not started. See `PHASE_STATUS.md` and `docs/architecture/PHASE_02_SPECIFICATION.md`. The scope is approved; the architecture it produces is PROPOSED until recorded in `DECISIONS.md`.
+- The 12-phase infrastructure roadmap (titles and sequence) was agreed by the owner and is recorded in `PHASE_STATUS.md`. Only Phases 01 and 02 are defined in detail.
+- The four documents `PLATFORM_OVERVIEW.md`, `DOMAIN_MODEL.md`, `CORE_CONCEPTS.md` and `PLATFORM_BOUNDARIES.md` in `docs/architecture/` are preliminary planning drafts: proposed, not owner-approved, and pending refinement and review in their Phase 02 batches.
 
 ### Proposed (not yet approved, except where marked Approved)
 
@@ -52,6 +54,8 @@ Each directory has its own `README.md`. Only placeholders exist; no platform fun
 - Tenant data is logically isolated from other tenants.
 - A tenant may enable one or more products.
 - Exact isolation mechanism, data model, and identifiers are not yet decided.
+
+Note: whether a tenant is the same thing as an organization is an open question (O-02 in `docs/architecture/PHASE_02_SPECIFICATION.md`). The first bullet above does not settle it.
 
 ## 6. Shared services (PROPOSED)
 
@@ -88,7 +92,7 @@ No Cloudflare project, Worker, or database has been created.
 - Identity and session approach.
 - Licensing model.
 - Whether the directory structure in section 3 is recorded as an approved decision.
-- Scope of Phases 03 to 12 (undefined). Phase 02 is defined (documentation only, not started); its open architecture questions O-01 to O-07 are in `docs/architecture/PHASE_02_SPECIFICATION.md`.
+- Detailed scope of Phases 03 to 12 (roadmap titles are agreed, but no detailed specification exists). Phase 02 is defined (documentation only, not started); its open architecture questions O-01 to O-07 are in `docs/architecture/PHASE_02_SPECIFICATION.md`.
 
 ## 10. Change process
 
