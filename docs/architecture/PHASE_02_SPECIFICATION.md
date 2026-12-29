@@ -1,8 +1,8 @@
 # Phase 02 Specification: Core Platform Architecture
 
-**Status:** Defined. Scope approved by the owner on 21 December 2026. Lifecycle status: **Not started**.
+**Status:** Defined. Scope approved by the owner on 21 December 2026. Lifecycle status: **In progress**. The owner authorized Batch 02.1, which has been delivered and awaits owner review (not approved). Batches 02.2 to 02.5 are **Not started**.
 **Nature:** documentation only. No application code, dependencies, configuration, database or deployment.
-**Batch 02.1 has not started.** The owner must explicitly authorize it.
+**Later batches:** the owner must explicitly authorize each one. Batch 02.2 has not been authorized.
 
 **Reading rule:** Approval of this phase's scope does not approve any architecture proposed in these documents. Only `DECISIONS.md` records approved decisions. Anything not recorded there is **PROPOSED**.
 
@@ -48,24 +48,24 @@ Phase 02 also does not: add application functionality, create tables or migratio
 | Document | Purpose | State |
 | --- | --- | --- |
 | `PHASE_02_SPECIFICATION.md` | Formal phase definition (this file) | Defined |
-| `PLATFORM_OVERVIEW.md` | Platform vision, shared vs independent, diagram, example | Preliminary planning draft (PROPOSED, not owner-approved) |
+| `PLATFORM_OVERVIEW.md` | Platform vision, shared vs independent, diagram, example | Refined in Batch 02.1 (PROPOSED; awaiting owner review) |
 | `DOMAIN_MODEL.md` | Entities, relationships, distinctions, open questions | Preliminary planning draft (PROPOSED, not owner-approved) |
-| `CORE_CONCEPTS.md` | Definitions of the nine core concepts | Preliminary planning draft (PROPOSED, not owner-approved) |
+| `CORE_CONCEPTS.md` | Definitions of the nine core concepts | Refined in Batch 02.1 (PROPOSED; awaiting owner review) |
 | `PLATFORM_BOUNDARIES.md` | Shared vs product responsibilities and coupling rules | Preliminary planning draft (PROPOSED, not owner-approved) |
 
-The four supporting documents are planned deliverables. They exist as preliminary drafts and are to be refined and reviewed in the batches below. Their existence does not mean that any batch has started, been implemented or been approved.
+The four supporting documents are planned deliverables, developed and reviewed in the batches below. None is owner-approved architecture.
 
 ## 5. Batch plan
 
 | Batch | Title | Main objective | Status |
 | --- | --- | --- | --- |
-| 02.1 | Platform Vision and Domain Terminology | Establish consistent terminology and platform vision | Not started |
+| 02.1 | Platform Vision and Domain Terminology | Establish consistent terminology and platform vision | Implemented (documentation); awaiting owner review; not approved |
 | 02.2 | Core Entities and Conceptual Relationships | Define the domain entities and their relationships | Not started |
 | 02.3 | Organization, Tenant and Multi-System Model | Establish the conceptual organizational and multi-system model | Not started |
 | 02.4 | Platform and Product Boundaries | Define shared infrastructure and independent product boundaries | Not started |
 | 02.5 | Architecture Review and Phase Closure | Reconcile documents, review decisions and prepare Phase 02 closure | Not started |
 
-Under D-006, work does not continue to the next batch until the owner approves. The owner must explicitly authorize the start of each batch, beginning with 02.1.
+Under D-006, work does not continue to the next batch until the owner approves. The owner must explicitly authorize the start of each batch.
 
 ## 6. Acceptance criteria for Phase 02
 
@@ -88,7 +88,7 @@ For owner review at Batch 02.5:
 
 ## 8. Decision discipline
 
-- `DECISIONS.md` is not changed by this phase definition. D-001 to D-008 are preserved.
+- `DECISIONS.md` is not changed by this phase definition or by Batch 02.1. D-001 to D-008 are preserved.
 - Unapproved architecture is labelled **PROPOSED**.
 - A conceptual model is not a binding implementation requirement.
 
@@ -107,3 +107,15 @@ All items are open and need an owner decision. Alternatives and trade-offs are i
 | O-07 | Does a System instance have its own tenant boundary, or sit inside the organization's? |
 
 Note: section 5 of `MASTER_ARCHITECTURE.md` (PROPOSED) says a tenant represents one business or organization. That treats O-02 as decided. It is not decided, and Batch 02.3 is expected to review it. A note in that section records this.
+
+Terminology questions T-01 to T-09 are recorded separately in `CORE_CONCEPTS.md` section 4. They are about word meanings and do not resolve or replace O-01 to O-07.
+
+## 10. Batch 02.1 record
+
+Batch 02.1 (Platform Vision and Domain Terminology) was authorized by the owner and delivered as documentation only. It is awaiting owner review and is not approved. It is not closed.
+
+- **Delivered:** a refined platform vision and platform vs system distinction (`PLATFORM_OVERVIEW.md`); refined definitions, supporting terms, usage rules and a terminology register (`CORE_CONCEPTS.md`); status updates in related documents.
+- **Reviewed, no change needed:** `DOMAIN_MODEL.md` and `PLATFORM_BOUNDARIES.md`.
+- **Checks performed:** a documentation consistency review and a terminology consistency review of the document texts. No code tests apply. `git diff --check` is run by the owner. No later batch or phase was started.
+- **Still proposed:** all terminology and architecture content. Nothing was added to `DECISIONS.md`.
+- **Still open:** O-01 to O-07, T-01 to T-09.

@@ -43,7 +43,7 @@ The 12 infrastructure phases and their titles were agreed by the owner. Only Pha
 | Phase | Title | Status |
 | --- | --- | --- |
 | 01 | Repository Governance and Foundation | Closed |
-| 02 | Core Platform Architecture | Defined and owner-approved; Not started |
+| 02 | Core Platform Architecture | Defined and owner-approved; In progress (Batch 02.1 delivered, awaiting owner review) |
 | 03 | Database and Data Architecture | Not started |
 | 04 | Identity and Access Management | Not started |
 | 05 | System Registration and Lifecycle | Not started |
@@ -60,8 +60,8 @@ The 12 infrastructure phases and their titles were agreed by the owner. Only Pha
 Full details and evidence are in `PHASE_STATUS.md`.
 
 - Phase 01 (Repository Governance and Foundation): closed by the owner on 21 December 2026.
-- Phase 02 (Core Platform Architecture): defined and approved by the owner on 21 December 2026 as a documentation-only phase. Implementation has not started. Batches 02.1 to 02.5 are Not started, and Batch 02.1 needs the owner's explicit authorization.
-- The four architecture documents in `docs/architecture/` (platform overview, domain model, core concepts, platform boundaries) are preliminary planning drafts: proposed, not owner-approved, and pending refinement and review in their Phase 02 batches.
+- Phase 02 (Core Platform Architecture): defined and approved by the owner on 21 December 2026 as a documentation-only phase. It is in progress. Batch 02.1 (Platform Vision and Domain Terminology) was authorized and delivered, and is awaiting owner review (not approved). Batches 02.2 to 02.5 are Not started and each needs the owner's explicit authorization.
+- The four architecture documents in `docs/architecture/` (platform overview, domain model, core concepts, platform boundaries) are proposed and not owner-approved. The platform overview and core concepts were refined in Batch 02.1; the domain model and platform boundaries remain preliminary planning drafts pending later Phase 02 batches.
 - Batch 01.1 (documentation): implemented; approval not recorded, awaiting owner confirmation.
 - Batch 01.2 (monorepo skeleton): implemented and approved.
 - Batch 01.3 (TypeScript foundation): implemented, tested and approved.
@@ -80,7 +80,7 @@ This structure was established in Batch 01.2 and contains placeholders only. It 
 | `modules/` | Future independent Jenga products, kept separate from the platform |
 | `infrastructure/` | Future Cloudflare and Cloudinary configuration |
 | `docs/` | Documentation: `architecture/`, `development/`, `batches/`, plus workflow documents |
-| `scripts/` | Future automation and maintenance scripts |
+| `scripts/` | Delivery tooling for installing batch ZIPs (see `docs/development/BATCH_ZIP_WORKFLOW.md`) |
 
 Each directory has its own `README.md` explaining its responsibility.
 
@@ -106,7 +106,9 @@ Workspaces: `@jenga/platform-web`, `@jenga/platform-api`, `@jenga/contracts`, `@
 | `HANDOFF.md` | Current state, owner decisions required, and next steps for the next Claude account |
 | `docs/DEVELOPMENT_WORKFLOW.md` | Roles and the mobile workflow |
 | `docs/PHASE_MANAGEMENT.md` | Phase/batch system, status vocabulary, approval and handoff rules |
-| `docs/architecture/PHASE_02_SPECIFICATION.md` | Formal Phase 02 definition (documentation only; Phase 02 not started) |
-| `docs/architecture/PLATFORM_OVERVIEW.md`, `DOMAIN_MODEL.md`, `CORE_CONCEPTS.md`, `PLATFORM_BOUNDARIES.md` | Preliminary planning drafts (proposed, not owner-approved), to be refined in Phase 02 batches |
+| `docs/development/BATCH_ZIP_WORKFLOW.md` | How batches are delivered as a ZIP and installed in Termux |
+| `docs/architecture/PHASE_02_SPECIFICATION.md` | Formal Phase 02 definition, batch plan and open decisions register |
+| `docs/architecture/PLATFORM_OVERVIEW.md`, `CORE_CONCEPTS.md` | Proposed platform vision and terminology, refined in Batch 02.1 (not owner-approved) |
+| `docs/architecture/DOMAIN_MODEL.md`, `PLATFORM_BOUNDARIES.md` | Preliminary planning drafts (proposed, not owner-approved), to be refined in later Phase 02 batches |
 
 New contributors and new Claude accounts should read `HANDOFF.md` first, then `PHASE_STATUS.md`, and must inspect the actual repository before changing anything. No batch or phase may start without owner approval.

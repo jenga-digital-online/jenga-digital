@@ -1,23 +1,45 @@
 # Platform Overview
 
-**Status:** Preliminary planning draft, PROPOSED and not owner-approved, pending refinement and review in the relevant Phase 02 batches (not started; this draft does not mean any batch has started, been implemented or been approved). Everything here is **PROPOSED** unless it cites an approved decision. See `PHASE_02_SPECIFICATION.md`.
+**Status:** Planning draft refined in Batch 02.1 (implemented, awaiting owner review; not owner-approved). Everything here is **PROPOSED** unless it cites an approved decision or the owner-approved Phase 02 objective. Terminology is in `CORE_CONCEPTS.md`. Open questions are in `PHASE_02_SPECIFICATION.md` and `DOMAIN_MODEL.md`.
 
-## 1. Vision
+## 1. How statements are labelled
 
-Jenga Digital is a modular platform: a central technology foundation that supports many independent, customizable business systems (D-001). Shared infrastructure is built before individual products. Each product should be customizable per business while reusing the same shared infrastructure.
+- **Established:** an approved decision (D-001 to D-008) or the owner-approved Phase 02 objective.
+- **Proposed:** a working statement that the owner has not approved.
+- **Open:** an unresolved question, identified by an ID (O-01 to O-07 for architecture questions, T-01 to T-09 for terminology questions).
 
-## 2. Shared infrastructure vs independent products (PROPOSED)
+## 2. Vision
 
-- **Shared platform:** capabilities every product relies on. `MASTER_ARCHITECTURE.md` proposes identity, configuration, licensing, media, integration and system registration. None has a defined interface, schema or endpoint.
-- **Independent systems (products):** business systems built later on the shared platform. A product should not depend on the internals of another product.
+**Established.** Jenga Digital is a modular platform: a central technology foundation that supports many independent, customizable business systems, with shared infrastructure built before individual products (D-001). The approved Phase 02 objective adds that a business must be able to use several Jenga systems without unrelated or duplicated organizational identities.
 
-Product names in `README.md` (for example Jenga Web and Jenga Commerce) are possible future products, not yet approved or started. They appear below only as illustrations.
+**Proposed vision statement.** One platform, many independent systems: an organization is known once, and can activate the systems it needs.
 
-## 3. Conceptual diagram (PROPOSED, not a design)
+## 3. Purpose (PROPOSED)
+
+- Give each organization one shared identity and one place from which its systems are activated.
+- Provide shared capabilities once, so individual systems do not each rebuild them.
+- Let each system evolve, be managed and be activated independently.
+- Allow new systems to be added later without redesigning the shared foundation.
+
+## 4. The platform and independent systems (PROPOSED)
+
+| Aspect | Jenga Digital platform | Independent system |
+| --- | --- | --- |
+| Role | Shared foundation that more than one system relies on | A business application addressing a distinct business need |
+| Contains business logic for a specific product | No | Yes, its own |
+| Knows about | Organizations, which systems each has activated, shared capabilities | Its own information and rules |
+| Managed | As shared infrastructure | Independently, per system and per activation |
+| Depends on other systems' internals | No | No |
+
+Shared capabilities proposed in `MASTER_ARCHITECTURE.md`: system registration, identity, configuration, licensing, media and integration. None has a defined interface, schema or endpoint. Whether this list is complete or correctly divided is open.
+
+Product names in `README.md` (for example Jenga Web and Jenga Commerce) are possible future systems, not approved or started. They appear below only as illustrations.
+
+## 5. Conceptual diagram (PROPOSED, not a design)
 
 ```mermaid
 flowchart TB
-  ORG["Organization (shared identity)"]
+  ORG["Organization (identified once)"]
   subgraph PLAT["Jenga Digital platform: shared infrastructure"]
     REG["System registration"]
     IDN["Identity"]
@@ -40,23 +62,28 @@ flowchart TB
 
 The diagram shows concepts and directions of dependency only. It says nothing about storage, services or deployment.
 
-## 4. Example: Glow Beauty (fictional, conceptual)
+## 6. Example: Glow Beauty (fictional, conceptual)
 
 Glow Beauty is an invented organization. The example uses Jenga Web and Jenga Commerce as illustrative systems. It is not an instruction to build them.
 
 | Aspect | Where it lives (PROPOSED) |
 | --- | --- |
-| Glow Beauty's organizational identity (name, legal identity, contacts) | Shared platform, recorded once |
-| Which systems Glow Beauty has activated | Shared platform (system registration concept) |
+| Glow Beauty's organizational identity (name, legal identity, contacts) | Platform, recorded once |
+| Which systems Glow Beauty has activated | Platform (system registration concept) |
 | Jenga Web content, pages and site settings | Inside the Jenga Web boundary |
 | Jenga Commerce catalog, orders and pricing | Inside the Jenga Commerce boundary |
-| Each product's own administration | Managed independently per product |
+| Glow Beauty's own shoppers | End customers of the organization, inside the relevant system; not platform Customers (T-03) |
+| Each system's own administration | Managed independently per system |
 
 What the example shows:
 
 - One organization has one shared identity. Activating a second system does not create a second organization.
-- Each activated system is independently managed.
-- Product-specific information stays inside the relevant product boundary.
+- Each activated system instance is independently managed.
+- System-specific information stays inside the relevant system boundary.
 - Exchange between the two systems, if ever wanted, goes through a controlled integration, not direct access to each other's data.
 
-Open questions the example raises (O-01 to O-07) are in `PHASE_02_SPECIFICATION.md` and `DOMAIN_MODEL.md`.
+## 7. What this document does not decide
+
+It does not decide how Customer, Organization and Tenant relate (O-01, O-02), where the isolation boundary sits (O-03, O-07), whether a user identity is global (O-04), at what level a Subscription applies (O-05), or whether an organization may hold several instances of one system (O-06). Those belong to later Phase 02 batches and to the owner.
+
+It also does not settle the terminology questions T-01 to T-09 in `CORE_CONCEPTS.md`.

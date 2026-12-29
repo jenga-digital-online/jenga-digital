@@ -1,6 +1,6 @@
 # Phase Status
 
-Last updated: approved 12-phase roadmap restored. Phase 01 is Closed. Phase 02 (Core Platform Architecture) was defined and approved by the owner on 21 December 2026; not started.
+Last updated: Phase 02 Batch 02.1 delivered, awaiting owner review. Phase 01 is Closed.
 
 ## Status vocabulary
 
@@ -22,7 +22,7 @@ There are 12 infrastructure phases. The titles and sequence below were agreed by
 | Phase | Title | Definition status | Status |
 | --- | --- | --- | --- |
 | 01 | Repository Governance and Foundation | Defined; title confirmed by the owner on 21 December 2026 | Closed |
-| 02 | Core Platform Architecture | Defined; approved by owner on 21 December 2026 | Not started |
+| 02 | Core Platform Architecture | Defined; approved by owner on 21 December 2026 | In progress (Batch 02.1 delivered; awaiting owner review) |
 | 03 | Database and Data Architecture | Agreed title only; not defined in detail | Not started |
 | 04 | Identity and Access Management | Agreed title only; not defined in detail | Not started |
 | 05 | System Registration and Lifecycle | Agreed title only; not defined in detail | Not started |
@@ -34,7 +34,7 @@ There are 12 infrastructure phases. The titles and sequence below were agreed by
 | 11 | Security, Testing and Recovery | Agreed title only; not defined in detail | Not started |
 | 12 | Platform Shell and Developer Handover | Agreed title only; not defined in detail | Not started |
 
-Rule: Each phase must be defined in detail and approved by the owner before any implementation begins. Phase 02 has been defined and approved (21 December 2026) but has not started. Phases 03 to 12 have not been defined in detail and have no implementation approval.
+Rule: Each phase must be defined in detail and approved by the owner before any implementation begins. Phase 02 has been defined and approved (21 December 2026). Phases 03 to 12 have not been defined in detail and have no implementation approval.
 
 Phase 01 closure: on 21 December 2026 the owner confirmed the Phase 01 title as "Repository Governance and Foundation" and closed Phase 01. Closing a phase does not change the individual batch approval records: Batch 01.1 remains awaiting owner confirmation, and Batches 01.2 to 01.5 remain approved.
 
@@ -50,17 +50,17 @@ Phase 01 closure: on 21 December 2026 the owner confirmed the Phase 01 title as 
 
 ## Phase 02 batches
 
-Phase 02 (Core Platform Architecture) was defined and approved by the owner on 21 December 2026. It is a documentation-only phase and has not started. Each batch needs the owner's explicit authorization to start. See `docs/architecture/PHASE_02_SPECIFICATION.md`.
+Phase 02 (Core Platform Architecture) was defined and approved by the owner on 21 December 2026. It is a documentation-only phase. Each batch needs the owner's explicit authorization to start. See `docs/architecture/PHASE_02_SPECIFICATION.md`.
 
-The four supporting documents in `docs/architecture/` (`PLATFORM_OVERVIEW.md`, `DOMAIN_MODEL.md`, `CORE_CONCEPTS.md`, `PLATFORM_BOUNDARIES.md`) are preliminary planning drafts: proposed, not owner-approved, and pending refinement and review in their Phase 02 batches. Their existence does not mean any batch has started, been implemented or been approved.
+| Batch | Title | Implemented | Tested | Approved by owner | Status and notes |
+| --- | --- | --- | --- | --- | --- |
+| 02.1 | Platform Vision and Domain Terminology | Yes (documentation) | Documentation and terminology consistency review only; no code tests apply; `git diff --check` run by the owner | No; awaiting owner review | Authorized by the owner and delivered. Commit hash to be recorded in git history. Not closed. |
+| 02.2 | Core Entities and Conceptual Relationships | No | No | No | Not started |
+| 02.3 | Organization, Tenant and Multi-System Model | No | No | No | Not started |
+| 02.4 | Platform and Product Boundaries | No | No | No | Not started |
+| 02.5 | Architecture Review and Phase Closure | No | No | No | Not started |
 
-| Batch | Title | Main objective | Status |
-| --- | --- | --- | --- |
-| 02.1 | Platform Vision and Domain Terminology | Establish consistent terminology and platform vision | Not started |
-| 02.2 | Core Entities and Conceptual Relationships | Define the domain entities and their relationships | Not started |
-| 02.3 | Organization, Tenant and Multi-System Model | Establish the conceptual organizational and multi-system model | Not started |
-| 02.4 | Platform and Product Boundaries | Define shared infrastructure and independent product boundaries | Not started |
-| 02.5 | Architecture Review and Phase Closure | Reconcile documents, review decisions and prepare Phase 02 closure | Not started |
+The four supporting documents in `docs/architecture/` are proposed, not owner-approved. `PLATFORM_OVERVIEW.md` and `CORE_CONCEPTS.md` were refined in Batch 02.1. `DOMAIN_MODEL.md` and `PLATFORM_BOUNDARIES.md` remain preliminary planning drafts pending Batches 02.2 to 02.4. Their existence does not mean a later batch has started.
 
 ## Open owner decisions
 
@@ -68,7 +68,7 @@ The unresolved owner decisions are listed in `HANDOFF.md`.
 
 ## Next permitted action
 
-Phase 01 is closed (owner decision, 21 December 2026). Phase 02 (Core Platform Architecture) is defined and owner-approved (21 December 2026) but not started, and Batch 02.1 has not started. The next permitted action is to await the owner's explicit authorization to start Batch 02.1. Phases 03 to 12 are not defined in detail and are not started. No implementation starts until the owner approves. Batch 01.1 remains awaiting owner confirmation.
+Owner review of Batch 02.1. Batch 02.2 and all later batches are not started and need the owner's explicit authorization. Phases 03 to 12 are not defined in detail and are not started. No implementation starts until the owner approves. Batch 01.1 remains awaiting owner confirmation.
 
 ## Batch completion record
 

@@ -20,9 +20,9 @@ This document describes the intended architecture of Jenga Digital.
 ### Established, not recorded as a decision
 
 - The repository directory structure (section 3). It was established in Batch 01.2, which the owner approved. Whether it should also be recorded as an approved architectural decision is awaiting owner confirmation (see `HANDOFF.md`).
-- Phase 02 ("Core Platform Architecture") is defined and its scope approved by the owner on 21 December 2026, as a documentation-only phase. It has not started. See `PHASE_STATUS.md` and `docs/architecture/PHASE_02_SPECIFICATION.md`. The scope is approved; the architecture it produces is PROPOSED until recorded in `DECISIONS.md`.
+- Phase 02 ("Core Platform Architecture") is defined and its scope approved by the owner on 21 December 2026, as a documentation-only phase. It is in progress: Batch 02.1 was authorized and delivered and is awaiting owner review; Batches 02.2 to 02.5 are not started. See `PHASE_STATUS.md` and `docs/architecture/PHASE_02_SPECIFICATION.md`. The scope is approved; the architecture it produces is PROPOSED until recorded in `DECISIONS.md`.
 - The 12-phase infrastructure roadmap (titles and sequence) was agreed by the owner and is recorded in `PHASE_STATUS.md`. Only Phases 01 and 02 are defined in detail.
-- The four documents `PLATFORM_OVERVIEW.md`, `DOMAIN_MODEL.md`, `CORE_CONCEPTS.md` and `PLATFORM_BOUNDARIES.md` in `docs/architecture/` are preliminary planning drafts: proposed, not owner-approved, and pending refinement and review in their Phase 02 batches.
+- The four documents `PLATFORM_OVERVIEW.md`, `DOMAIN_MODEL.md`, `CORE_CONCEPTS.md` and `PLATFORM_BOUNDARIES.md` in `docs/architecture/` are proposed and not owner-approved. The first and third were refined in Batch 02.1; the others remain preliminary planning drafts pending later Phase 02 batches.
 
 ### Proposed (not yet approved, except where marked Approved)
 
@@ -39,14 +39,16 @@ Jenga Digital is a central platform that supports many independent business syst
 - `modules/`: future independent products, kept separate from the platform. Not an active workspace.
 - `infrastructure/`: future Cloudflare and Cloudinary configuration.
 - `docs/`: documentation (`architecture/`, `development/`, `batches/`, plus workflow documents).
-- `scripts/`: future automation and maintenance scripts.
+- `scripts/`: delivery tooling for installing batch ZIPs; future automation and maintenance scripts.
 
-Each directory has its own `README.md`. Only placeholders exist; no platform functionality is implemented.
+Each directory has its own `README.md`. Only placeholders exist for the platform itself; no platform functionality is implemented.
 
 ## 4. Shared infrastructure vs independent products (PROPOSED)
 
 - **Shared infrastructure:** common services every product relies on (identity, configuration, licensing, media, integration, system registration). Built first.
 - **Independent products:** business systems built later on top of shared services. A product should not depend on the internals of another product.
+
+Terminology: see `docs/architecture/CORE_CONCEPTS.md`. In these documents "system" and "product" are used as working synonyms for the same concept (T-01, not decided).
 
 ## 5. Multi-tenant architecture (PROPOSED)
 
@@ -82,7 +84,6 @@ No Cloudflare project, Worker, or database has been created.
 > **Approved (D-002, D-006):** Development must be mobile-first and doable from an Android phone; work proceeds in small batches.
 > All other items in this section remain proposed and not yet approved.
 
-
 - All work must be doable from an Android phone with SPCK and Termux.
 - Work is delivered in small batches with complete files.
 
@@ -92,7 +93,7 @@ No Cloudflare project, Worker, or database has been created.
 - Identity and session approach.
 - Licensing model.
 - Whether the directory structure in section 3 is recorded as an approved decision.
-- Detailed scope of Phases 03 to 12 (roadmap titles are agreed, but no detailed specification exists). Phase 02 is defined (documentation only, not started); its open architecture questions O-01 to O-07 are in `docs/architecture/PHASE_02_SPECIFICATION.md`.
+- Detailed scope of Phases 03 to 12 (roadmap titles are agreed, but no detailed specification exists). Phase 02 is defined (documentation only, in progress); its open architecture questions O-01 to O-07 are in `docs/architecture/PHASE_02_SPECIFICATION.md`, and its terminology questions T-01 to T-09 are in `docs/architecture/CORE_CONCEPTS.md`.
 
 ## 10. Change process
 
