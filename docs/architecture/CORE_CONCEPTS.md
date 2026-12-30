@@ -1,6 +1,6 @@
 # Core Concepts
 
-**Status:** Planning draft refined in Batch 02.1 (implemented, awaiting owner review; not owner-approved). The definitions are **PROPOSED** working definitions. Only decisions D-001 to D-008 are approved. Terms are not interchangeable unless this document says so.
+**Status:** Planning draft refined in Batch 02.1. The owner approved Batch 02.1 as delivered; the definitions remain **PROPOSED** working definitions, and no terminology choice is recorded in `DECISIONS.md`. Only decisions D-001 to D-008 are approved. Terms are not interchangeable unless this document says so.
 
 ## How to read this document
 
@@ -9,6 +9,8 @@
 - **Open:** an unresolved question. O-01 to O-07 are architecture questions (see `PHASE_02_SPECIFICATION.md`). T-01 to T-09 are terminology questions (section 4 below).
 
 ## 1. Core concepts
+
+These are definitions. What each concept is responsible for, and how the concepts relate, is in `DOMAIN_MODEL.md` (Batch 02.2) and is not repeated here.
 
 ### 1.1 Jenga Digital platform
 
@@ -160,3 +162,4 @@ These are questions about words and their meanings. They are separate from the a
 - It delivers refined proposed terminology and a register of terminology questions.
 - It does not approve any architecture. Approval of the delivered batch by the owner would not by itself add anything to `DECISIONS.md`.
 - It does not resolve O-01 to O-07, finalize the entity relationships (Batch 02.2) or the organization, tenant and multi-system model (Batch 02.3), or define boundaries (Batch 02.4).
+- Batch 02.2 builds on these definitions in `DOMAIN_MODEL.md` without changing them. T-01 to T-09 remain open.

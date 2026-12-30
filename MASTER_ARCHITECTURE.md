@@ -20,9 +20,9 @@ This document describes the intended architecture of Jenga Digital.
 ### Established, not recorded as a decision
 
 - The repository directory structure (section 3). It was established in Batch 01.2, which the owner approved. Whether it should also be recorded as an approved architectural decision is awaiting owner confirmation (see `HANDOFF.md`).
-- Phase 02 ("Core Platform Architecture") is defined and its scope approved by the owner on 21 December 2026, as a documentation-only phase. It is in progress: Batch 02.1 was authorized and delivered and is awaiting owner review; Batches 02.2 to 02.5 are not started. See `PHASE_STATUS.md` and `docs/architecture/PHASE_02_SPECIFICATION.md`. The scope is approved; the architecture it produces is PROPOSED until recorded in `DECISIONS.md`.
+- Phase 02 ("Core Platform Architecture") is defined and its scope approved by the owner on 21 December 2026, as a documentation-only phase. It is in progress: Batch 02.1 was approved by the owner; Batch 02.2 was authorized and delivered and is awaiting owner review; Batches 02.3 to 02.5 are not started. See `PHASE_STATUS.md` and `docs/architecture/PHASE_02_SPECIFICATION.md`. The scope is approved; the architecture it produces is PROPOSED until recorded in `DECISIONS.md`.
 - The 12-phase infrastructure roadmap (titles and sequence) was agreed by the owner and is recorded in `PHASE_STATUS.md`. Only Phases 01 and 02 are defined in detail.
-- The four documents `PLATFORM_OVERVIEW.md`, `DOMAIN_MODEL.md`, `CORE_CONCEPTS.md` and `PLATFORM_BOUNDARIES.md` in `docs/architecture/` are proposed and not owner-approved. The first and third were refined in Batch 02.1; the others remain preliminary planning drafts pending later Phase 02 batches.
+- The four documents `PLATFORM_OVERVIEW.md`, `DOMAIN_MODEL.md`, `CORE_CONCEPTS.md` and `PLATFORM_BOUNDARIES.md` in `docs/architecture/` hold proposed architecture, not owner-approved decisions. The first and third were refined in Batch 02.1, the second in Batch 02.2, and the fourth remains a preliminary planning draft pending Batch 02.4.
 
 ### Proposed (not yet approved, except where marked Approved)
 

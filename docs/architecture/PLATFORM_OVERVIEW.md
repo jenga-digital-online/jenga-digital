@@ -1,6 +1,6 @@
 # Platform Overview
 
-**Status:** Planning draft refined in Batch 02.1 (implemented, awaiting owner review; not owner-approved). Everything here is **PROPOSED** unless it cites an approved decision or the owner-approved Phase 02 objective. Terminology is in `CORE_CONCEPTS.md`. Open questions are in `PHASE_02_SPECIFICATION.md` and `DOMAIN_MODEL.md`.
+**Status:** Planning draft refined in Batch 02.1. The owner approved Batch 02.1 as delivered; the content remains **PROPOSED** architecture, not recorded in `DECISIONS.md`. Everything here is **PROPOSED** unless it cites an approved decision or the owner-approved Phase 02 objective. Terminology is in `CORE_CONCEPTS.md`. Entity definitions, responsibilities and relationships (Batch 02.2) are in `DOMAIN_MODEL.md`. Open questions are in `PHASE_02_SPECIFICATION.md` and `DOMAIN_MODEL.md`.
 
 ## 1. How statements are labelled
 
@@ -87,3 +87,7 @@ What the example shows:
 It does not decide how Customer, Organization and Tenant relate (O-01, O-02), where the isolation boundary sits (O-03, O-07), whether a user identity is global (O-04), at what level a Subscription applies (O-05), or whether an organization may hold several instances of one system (O-06). Those belong to later Phase 02 batches and to the owner.
 
 It also does not settle the terminology questions T-01 to T-09 in `CORE_CONCEPTS.md`.
+
+## 8. Where entity detail lives
+
+This overview does not repeat entity definitions or relationships. For what each entity represents and is responsible for, and for the conceptual relationship model and diagram, see `DOMAIN_MODEL.md` (refined in Batch 02.2, proposed and not owner-approved).

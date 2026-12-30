@@ -43,7 +43,7 @@ The 12 infrastructure phases and their titles were agreed by the owner. Only Pha
 | Phase | Title | Status |
 | --- | --- | --- |
 | 01 | Repository Governance and Foundation | Closed |
-| 02 | Core Platform Architecture | Defined and owner-approved; In progress (Batch 02.1 delivered, awaiting owner review) |
+| 02 | Core Platform Architecture | Defined and owner-approved; In progress (Batch 02.1 approved; Batch 02.2 awaiting owner review; closure pending) |
 | 03 | Database and Data Architecture | Not started |
 | 04 | Identity and Access Management | Not started |
 | 05 | System Registration and Lifecycle | Not started |
@@ -60,8 +60,8 @@ The 12 infrastructure phases and their titles were agreed by the owner. Only Pha
 Full details and evidence are in `PHASE_STATUS.md`.
 
 - Phase 01 (Repository Governance and Foundation): closed by the owner on 21 December 2026.
-- Phase 02 (Core Platform Architecture): defined and approved by the owner on 21 December 2026 as a documentation-only phase. It is in progress. Batch 02.1 (Platform Vision and Domain Terminology) was authorized and delivered, and is awaiting owner review (not approved). Batches 02.2 to 02.5 are Not started and each needs the owner's explicit authorization.
-- The four architecture documents in `docs/architecture/` (platform overview, domain model, core concepts, platform boundaries) are proposed and not owner-approved. The platform overview and core concepts were refined in Batch 02.1; the domain model and platform boundaries remain preliminary planning drafts pending later Phase 02 batches.
+- Phase 02 (Core Platform Architecture): defined and approved by the owner on 21 December 2026 as a documentation-only phase. It is in progress; closure is pending. Batch 02.1 (Platform Vision and Domain Terminology) was approved by the owner. Batch 02.2 (Core Entities and Conceptual Relationships) was authorized and delivered, and is awaiting owner review (not approved). Batches 02.3 to 02.5 are Not started and each needs the owner's explicit authorization.
+- The four architecture documents in `docs/architecture/` (platform overview, domain model, core concepts, platform boundaries) hold proposed architecture, not owner-approved decisions. The platform overview and core concepts were refined in Batch 02.1, the domain model in Batch 02.2, and the platform boundaries remain a preliminary planning draft pending Batch 02.4.
 - Batch 01.1 (documentation): implemented; approval not recorded, awaiting owner confirmation.
 - Batch 01.2 (monorepo skeleton): implemented and approved.
 - Batch 01.3 (TypeScript foundation): implemented, tested and approved.
@@ -108,7 +108,8 @@ Workspaces: `@jenga/platform-web`, `@jenga/platform-api`, `@jenga/contracts`, `@
 | `docs/PHASE_MANAGEMENT.md` | Phase/batch system, status vocabulary, approval and handoff rules |
 | `docs/development/BATCH_ZIP_WORKFLOW.md` | How batches are delivered as a ZIP and installed in Termux |
 | `docs/architecture/PHASE_02_SPECIFICATION.md` | Formal Phase 02 definition, batch plan and open decisions register |
-| `docs/architecture/PLATFORM_OVERVIEW.md`, `CORE_CONCEPTS.md` | Proposed platform vision and terminology, refined in Batch 02.1 (not owner-approved) |
-| `docs/architecture/DOMAIN_MODEL.md`, `PLATFORM_BOUNDARIES.md` | Preliminary planning drafts (proposed, not owner-approved), to be refined in later Phase 02 batches |
+| `docs/architecture/PLATFORM_OVERVIEW.md`, `CORE_CONCEPTS.md` | Proposed platform vision and terminology, refined in Batch 02.1 (batch approved; content proposed) |
+| `docs/architecture/DOMAIN_MODEL.md` | Proposed entity and relationship model, refined in Batch 02.2 (awaiting owner review) |
+| `docs/architecture/PLATFORM_BOUNDARIES.md` | Preliminary planning draft (proposed), to be refined in Batch 02.4 |
 
 New contributors and new Claude accounts should read `HANDOFF.md` first, then `PHASE_STATUS.md`, and must inspect the actual repository before changing anything. No batch or phase may start without owner approval.
