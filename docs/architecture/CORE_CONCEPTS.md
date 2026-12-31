@@ -1,12 +1,12 @@
 # Core Concepts
 
-**Status:** Planning draft refined in Batch 02.1. The owner approved Batch 02.1 as delivered; the definitions remain **PROPOSED** working definitions, and no terminology choice is recorded in `DECISIONS.md`. Only decisions D-001 to D-008 are approved. Terms are not interchangeable unless this document says so.
+**Status:** Planning draft refined in Batch 02.1. The owner approved Batch 02.1 as delivered; the definitions remain **PROPOSED** working definitions, and no terminology choice is recorded in `DECISIONS.md`. Batch 02.3 added supporting terms, usage rules 9 and 10 and the terminology question T-10 (awaiting owner review). The nine core definitions are unchanged. Only decisions D-001 to D-008 are approved. Terms are not interchangeable unless this document says so.
 
 ## How to read this document
 
 - **Established:** an approved decision or the owner-approved Phase 02 objective.
 - **Proposed:** a working definition or convention that the owner has not approved.
-- **Open:** an unresolved question. O-01 to O-07 are architecture questions (see `PHASE_02_SPECIFICATION.md`). T-01 to T-09 are terminology questions (section 4 below).
+- **Open:** an unresolved question. O-01 to O-07 are architecture questions (see `PHASE_02_SPECIFICATION.md`); O-08 to O-11 were raised in Batch 02.3. T-01 to T-10 are terminology questions (section 4 below).
 
 ## 1. Core concepts
 
@@ -94,6 +94,9 @@ These are definitions. What each concept is responsible for, and how the concept
 
 - **Organizational identity:** the information that identifies an organization on the platform (for example its name and contacts), recorded once. It is distinct from signing in (T-08).
 - **Activation:** the act or state of an organization having a system instance in use. It is distinct from registration (T-07).
+- **Membership:** a person's association with one organization, through which the person acts for it. Proposed in Batch 02.3 (T-10); needed only if one person identity can serve several organizations (O-04).
+- **Purchaser and beneficiary:** the Customer is the purchaser and commercial owner of a Subscription. The Organization that the Subscription benefits is the beneficiary. They may be the same party or different parties (O-01).
+- **Organization-level data and instance data domain:** organization-level data is what the platform holds about an organization (its identity, memberships and activations). An instance data domain is the data a System instance holds for its own use. Neither is a Tenant. Proposed in Batch 02.3 (O-03, O-07).
 - **End customer:** a customer of an organization, served through one of its systems (for example a shopper of the fictional Glow Beauty). An end customer is not a platform Customer. Whether end customers are Users is open (T-03, T-04).
 
 ## 3. Consistent usage rules (PROPOSED)
@@ -106,6 +109,8 @@ These are definitions. What each concept is responsible for, and how the concept
 6. Prefer "system". Use "product" in names and commercial context.
 7. Where a relationship is undecided, cite the open decision ID (O or T) instead of assuming an answer.
 8. Use "the platform" or "the Jenga Digital platform". The "shared platform" wording in `PLATFORM_BOUNDARIES.md` means the same thing. Harmonizing it is left for Batch 02.4.
+9. Use "membership" for the association between a person and an organization. Do not call it an account.
+10. Use "tenant" only for the isolation boundary. Never use it for a deployment environment, a database, a hosting account or an organization.
 
 ## 4. Terminology register
 
@@ -157,9 +162,14 @@ These are questions about words and their meanings. They are separate from the a
 - Working use: "the platform" or "the Jenga Digital platform".
 - Needs: harmonize in Batch 02.4.
 
+**T-10: "membership", "access context" and "association".**
+- Alternatives: (A) "Membership" for the association between a person and an organization; (B) "access context"; (C) leave it as an unnamed relationship.
+- Working use in Batch 02.3: A.
+- Needs: owner confirmation. Relevant only if O-04 is resolved as recommended in `DOMAIN_MODEL.md` section 8.2.
+
 ## 5. What Batch 02.1 does and does not establish
 
 - It delivers refined proposed terminology and a register of terminology questions.
 - It does not approve any architecture. Approval of the delivered batch by the owner would not by itself add anything to `DECISIONS.md`.
 - It does not resolve O-01 to O-07, finalize the entity relationships (Batch 02.2) or the organization, tenant and multi-system model (Batch 02.3), or define boundaries (Batch 02.4).
-- Batch 02.2 builds on these definitions in `DOMAIN_MODEL.md` without changing them. T-01 to T-09 remain open.
+- Batch 02.2 builds on these definitions in `DOMAIN_MODEL.md` without changing them. T-01 to T-10 remain open.

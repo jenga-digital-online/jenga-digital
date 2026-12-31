@@ -1,6 +1,6 @@
 # Phase Status
 
-Last updated: Batch 02.1 approved by the owner; Batch 02.2 delivered, awaiting owner review. Phase 01 is Closed.
+Last updated: Batches 02.1 and 02.2 approved by the owner; Batch 02.3 delivered, awaiting owner review. Phase 01 is Closed.
 
 ## Status vocabulary
 
@@ -22,7 +22,7 @@ There are 12 infrastructure phases. The titles and sequence below were agreed by
 | Phase | Title | Definition status | Status |
 | --- | --- | --- | --- |
 | 01 | Repository Governance and Foundation | Defined; title confirmed by the owner on 21 December 2026 | Closed |
-| 02 | Core Platform Architecture | Defined; approved by owner on 21 December 2026 | In progress (Batch 02.1 approved; Batch 02.2 awaiting owner review; closure pending) |
+| 02 | Core Platform Architecture | Defined; approved by owner on 21 December 2026 | In progress (Batches 02.1 and 02.2 approved; Batch 02.3 awaiting owner review; closure pending) |
 | 03 | Database and Data Architecture | Agreed title only; not defined in detail | Not started |
 | 04 | Identity and Access Management | Agreed title only; not defined in detail | Not started |
 | 05 | System Registration and Lifecycle | Agreed title only; not defined in detail | Not started |
@@ -55,12 +55,12 @@ Phase 02 (Core Platform Architecture) was defined and approved by the owner on 2
 | Batch | Title | Implemented | Tested | Approved by owner | Status and notes |
 | --- | --- | --- | --- | --- | --- |
 | 02.1 | Platform Vision and Domain Terminology | Yes (documentation) | Documentation and terminology consistency review only; no code tests apply | Yes (stated by the owner in the Batch 02.2 authorization, 29 December 2026; approval date not stated) | Delivered in commit b6dd755. Approval did not record any terminology choice or decision in `DECISIONS.md`. Not closed. |
-| 02.2 | Core Entities and Conceptual Relationships | Yes (documentation) | Documentation and terminology consistency review only; whitespace check; no code tests apply | No; awaiting owner review | Authorized by the owner on 29 December 2026 and delivered. Commit hash to be recorded in git history. Not closed. |
-| 02.3 | Organization, Tenant and Multi-System Model | No | No | No | Not started; not yet authorized |
-| 02.4 | Platform and Product Boundaries | No | No | No | Not started |
+| 02.2 | Core Entities and Conceptual Relationships | Yes (documentation) | Documentation and terminology consistency review only; whitespace check; no code tests apply | Yes (owner's explicit approval, 30 December 2026, stated in the Batch 02.3 authorization) | Authorized on 29 December 2026 and delivered in commit 2e59878. Approval did not record any decision in `DECISIONS.md`. Not closed. |
+| 02.3 | Organization, Tenant and Multi-System Model | Yes (documentation) | Documentation, terminology and scenario consistency review only; whitespace check; no code tests apply | No; awaiting owner review | Authorized by the owner on 30 December 2026 and delivered. Commit hash to be recorded in git history. All recommendations are Proposed. Not closed. |
+| 02.4 | Platform and Product Boundaries | No | No | No | Not started; not yet authorized |
 | 02.5 | Architecture Review and Phase Closure | No | No | No | Not started |
 
-The four supporting documents in `docs/architecture/` hold proposed architecture, not owner-approved decisions. `PLATFORM_OVERVIEW.md` and `CORE_CONCEPTS.md` were refined in Batch 02.1 (approved as delivered). `DOMAIN_MODEL.md` was refined in Batch 02.2 (awaiting owner review). `PLATFORM_BOUNDARIES.md` remains a preliminary planning draft pending Batch 02.4. Their existence does not mean a later batch has started.
+The four supporting documents in `docs/architecture/` hold proposed architecture, not owner-approved decisions. `PLATFORM_OVERVIEW.md` and `CORE_CONCEPTS.md` were refined in Batch 02.1 (approved as delivered). `DOMAIN_MODEL.md` was refined in Batch 02.2 (approved as delivered) and Batch 02.3 (awaiting owner review). `PLATFORM_BOUNDARIES.md` remains a preliminary planning draft pending Batch 02.4. Their existence does not mean a later batch has started.
 
 ## Open owner decisions
 
@@ -68,7 +68,7 @@ The unresolved owner decisions are listed in `HANDOFF.md`.
 
 ## Next permitted action
 
-Owner review of Batch 02.2. Batch 02.3 and all later batches are not started and need the owner's explicit authorization. Phase 02 closure is pending and needs an explicit owner decision. Phases 03 to 12 are not defined in detail and are not started. No implementation starts until the owner approves. Batch 01.1 remains awaiting owner confirmation.
+Owner review of Batch 02.3. Batch 02.4 and all later batches are not started and need the owner's explicit authorization. Phase 02 closure is pending and needs an explicit owner decision. Phases 03 to 12 are not defined in detail and are not started. No implementation starts until the owner approves. Batch 01.1 remains awaiting owner confirmation.
 
 ## Batch completion record
 

@@ -1,12 +1,12 @@
 # Platform Overview
 
-**Status:** Planning draft refined in Batch 02.1. The owner approved Batch 02.1 as delivered; the content remains **PROPOSED** architecture, not recorded in `DECISIONS.md`. Everything here is **PROPOSED** unless it cites an approved decision or the owner-approved Phase 02 objective. Terminology is in `CORE_CONCEPTS.md`. Entity definitions, responsibilities and relationships (Batch 02.2) are in `DOMAIN_MODEL.md`. Open questions are in `PHASE_02_SPECIFICATION.md` and `DOMAIN_MODEL.md`.
+**Status:** Planning draft refined in Batch 02.1. The owner approved Batch 02.1 as delivered; the content remains **PROPOSED** architecture, not recorded in `DECISIONS.md`. Everything here is **PROPOSED** unless it cites an approved decision or the owner-approved Phase 02 objective. Terminology is in `CORE_CONCEPTS.md`. Entity definitions, responsibilities and relationships (Batch 02.2), and the organization, tenant and multi-system model (Batch 02.3, awaiting owner review), are in `DOMAIN_MODEL.md`. Open questions are in `PHASE_02_SPECIFICATION.md` and `DOMAIN_MODEL.md`.
 
 ## 1. How statements are labelled
 
 - **Established:** an approved decision (D-001 to D-008) or the owner-approved Phase 02 objective.
 - **Proposed:** a working statement that the owner has not approved.
-- **Open:** an unresolved question, identified by an ID (O-01 to O-07 for architecture questions, T-01 to T-09 for terminology questions).
+- **Open:** an unresolved question, identified by an ID (O-01 to O-11 for architecture questions, T-01 to T-10 for terminology questions).
 
 ## 2. Vision
 
@@ -86,8 +86,8 @@ What the example shows:
 
 It does not decide how Customer, Organization and Tenant relate (O-01, O-02), where the isolation boundary sits (O-03, O-07), whether a user identity is global (O-04), at what level a Subscription applies (O-05), or whether an organization may hold several instances of one system (O-06). Those belong to later Phase 02 batches and to the owner.
 
-It also does not settle the terminology questions T-01 to T-09 in `CORE_CONCEPTS.md`.
+It also does not settle the terminology questions T-01 to T-10 in `CORE_CONCEPTS.md`.
 
 ## 8. Where entity detail lives
 
-This overview does not repeat entity definitions or relationships. For what each entity represents and is responsible for, and for the conceptual relationship model and diagram, see `DOMAIN_MODEL.md` (refined in Batch 02.2, proposed and not owner-approved).
+This overview does not repeat entity definitions or relationships. For what each entity represents and is responsible for, for the conceptual relationship model and diagrams, and for the organization, tenant and multi-system model, see `DOMAIN_MODEL.md` (Batches 02.2 and 02.3; proposed and not owner-approved).
